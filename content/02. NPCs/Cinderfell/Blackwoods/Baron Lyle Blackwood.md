@@ -1,0 +1,73 @@
+---
+aliases:
+- Baron
+- Lyle
+tags:
+- Blackwood
+---
+Location: [[Baron's Keep]], [[Cinderfell]]
+Occupation: Baron
+Race: Halfling
+Gender: Male
+Age: 
+
+Features:
+- Dark black beard
+- Piercing blue eyes
+- Looks like Liam Hemsworth
+
+---
+Related Quests:
+- [[Baron Quest]]
+- [[Lighthouse Quest]]
+- [[Mineshaft Quest]]
+
+---
+[[Session 6]]
+- Has one son - [[Garret Blackwood]] - 15, Spitting image of him
+- Has two daughters, 18 and 27
+- Ten years in his position since taking over from his father
+- Married
+
+[[Session 8]]
+- Wasn't a fan of [[Lucien]] according to [[Silas]]
+- Has a wife called [[Cora Blackwood]], they are currently arguing
+	- She wants to arrange a marriage of their daughters, [[Vanii Blackwood]] and [[Bree Blackwood]]
+	- He and his wife was an arranged marriage
+	- The marriage will be to other royal halflings on another continent
+- He needs to be the one to unlock the [[Gem Stone Crown]]
+- His ancestors wanted to keep [[Sun Stone Obsidian]] a secret and so closed the [[Cinderfell Mines]]. Lyle is unsure why exactly
+
+[[Session 9]]
+- Found waiting at the entrance of the [[Cinderfell Mines]] with [[Saidiel]] and [[Gloin]]
+- Is wearing the [[Gem Stone Crown]]
+- Said his ancestor [[Perrin Blackwood]] sealed the [[Cinderfell Mines]] centuries ago and that a powerful spell there is causing the current bad weather in [[Cinderfell]]
+- Suggested there are powerful artefacts within the mine
+- Tells [[Champions of Cinderfell]] if they remove the spell their pact to him can be broken and they can keep the artefacts found down there
+- Does not enter the [[Cinderfell Mines]] himself
+
+[[Session 11]]
+- Comes to the party’s room after being summoned by [[Captain Serafeen|Serafeen]].
+- Listens to the group’s account of [[Lucien]] and the mines and seems shocked; insight checks suggest he’s telling the truth.
+- Breaks the pact he made with the group, formally freeing them.
+- Encourages them to enjoy the city’s festivities for [[Garret Blackwood|Garret]]’s name day while they work out how to help [[Saidiel]].
+- Toasts [[Garret Blackwood|Garret]] on stage with a flagon of mead during the celebration.
+- Invites the party to play halfling dice, loses to [[Lysander Felheart|Lysander]] for the first time, and kisses him in congratulations.
+- Later goes downstairs with [[Renion Rouge]] to check on [[Saidiel]] and hears the plan to send the party back into the [[Cinderfell Mines|Mines]] for the [[Moonstone Nightshade]].
+
+[[Session 13]]
+- Isn’t present for the ritual to revive [[Saidiel]] but later meets the group in the great hall, wearing his [[Gem Stone Crown]] and clearly hungover.
+- Apologises for not being there to help with [[Saidiel]]’s recovery and expresses worry about what’s coming.
+- Lays out three strategic options: confront the [[Citadel of Mages]] directly about [[Lucien]], pursue the missing people/[[Three Eyed Cult]], or investigate [[Lucien]] further through an inside informant. The group decide to pursue the missing people.
+- Confirms the [[Cinderfell Mines|Mines]] are why [[Cinderfell]] was founded and grants the party access to his private [[Library]].
+- Sends a guard to fetch [[Daisy's Necklace]] and another to get [[Renion Rouge|Renion]] for the scrying.
+
+[[Session 14]]
+- Admits he once asked [[Lucien]] to scry on [[Welby]] when he was missing but now doesn’t trust those results.
+- Accept [[Welby]]'s old sword from [[Jazz Quillspine|Jazz]] to serve as a new scrying focus for [[Saidiel]].
+- Gives the party 3 gold pieces each to prepare for their journey.
+- Tells [[Cora Blackwood|Cora]] they “need to send the girls out,” later explained as marrying his daughters off to secure alliances.
+- Discusses options for reaching the [[Isle of Tears]] and supports going through [[Silas]] and a ship.
+
+[[Session 24]]
+- [[Saidiel]] reports that Lyle is physically well but has become concerningly obsessed with the [[Gem Stone Crown]]. The cause is unknown.

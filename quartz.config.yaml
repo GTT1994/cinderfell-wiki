@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+extends: default
+configuration:
+  pageTitle: Champions of Cinderfell
+  pageTitleSuffix: " · Cinderfell Wiki"
+  analytics: null
+  baseUrl: gtt1994.github.io/cinderfell-wiki
+  ignorePatterns:
+    - .obsidian
+  theme:
+    fontOrigin: googleFonts
+    typography:
+      title: Cinzel Decorative
+      header: Cinzel
+      body: EB Garamond
+      code: IBM Plex Mono
+    colors:
+      lightMode: &ember
+        light: "#0f0c0a"
+        lightgray: "#3a2a1c"
+        gray: "#7a6248"
+        darkgray: "#d9cdb8"
+        dark: "#f0c27a"
+        secondary: "#e0a458"
+        tertiary: "#d0683a"
+        highlight: rgba(224, 164, 88, 0.10)
+        textHighlight: "#b5562a88"
+      darkMode: *ember
+plugins:
+  - source: "@quartz-community/created-modified-date"
+    options:
+      priority:
+        - frontmatter
+        - filesystem
+  - source: "@quartz-community/cname"
+    enabled: false
+  - source: "@quartz-community/darkmode"
+    enabled: false
+  - source: "@quartz-community/explorer"
+    options:
+      title: The chronicle
+      folderDefaultState: collapsed
+      sort:
+        - folder
+        - name
+  - source: "@quartz-community/footer"
+    options:
+      links: {}
+  - source: "@quartz-community/note-properties"
+    options:
+      hidePropertiesView: true
+  - source: "@quartz-community/tag-list"
+    enabled: true

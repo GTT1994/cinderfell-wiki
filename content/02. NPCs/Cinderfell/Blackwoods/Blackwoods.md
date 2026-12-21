@@ -1,0 +1,23 @@
+- Family that rule [[Cinderfell]]
+- Family crest is a shield with a small three in the middle
+- Members:
+	- [[Baron Lyle Blackwood]] 
+		- Current Baron on [[Cinderfell]] and leader of the city/guards
+		- Married to [[Cora Blackwood]]
+		- Also has three children, [[Garret Blackwood]], [[Vanii Blackwood]], [[Bree Blackwood]]
+	- [[Garret Blackwood]]
+		- Son of [[Baron Lyle Blackwood]]
+	- [[Welby Blackwood]]
+		- Brother of [[Baron Lyle Blackwood]]
+		- Currently Missing
+		- Might be [[Unnamed Halfling "W"]]
+	- [[Perrin Blackwood]]
+		- Ancestor of [[Baron Lyle Blackwood]]
+		- Founder of [[Cinderfell]]
+		- Laid to rest in [[Blackwood Crypt]]
+	- [[Cora Blackwood]]
+		- Wife of [[Baron Lyle Blackwood]]
+	- [[Vanii Blackwood]]
+		- Eldest daughter of [[Baron Lyle Blackwood]]
+	- [[Bree Blackwood]]
+		- Youngest daughter of [[Baron Lyle Blackwood]]

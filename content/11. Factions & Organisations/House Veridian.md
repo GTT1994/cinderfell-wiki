@@ -1,0 +1,17 @@
+# House Veridian
+
+**Type:** Noble house  
+**Connection:** Former employers of [[Jazz Quillspine|Jazz]]
+
+## Known facts
+
+- Jazz was once a court jester and bard for the house.
+- After Jazz exposed and leaked information about its corruption, a member of the house tortured him and cut off two fingers from his left hand.
+- Jazz escaped with help from an unnamed guard and remains on the run from the house.
+
+## Unknowns
+
+- The house’s specific crimes, current leadership, and whether it knows Jazz’s present location.
+
+---
+Related notes: [[Jazz Quillspine]], [[Alrick Veridian]], [[Tobias Veridian]]

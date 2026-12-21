@@ -1,0 +1,80 @@
+@use "./variables.scss" as *;
+
+// Champions of Cinderfell: dark fantasy theme
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-size: 1.12rem;
+}
+
+// Site title in the sidebar
+.page-title,
+.page-title a {
+  color: #f0c27a;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+// Headings: gold with an ember rule under page titles
+h1.article-title {
+  letter-spacing: 0.03em;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--lightgray);
+}
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: 0.02em;
+}
+
+// Links: amber with a dotted underline instead of a box
+a.internal {
+  background-color: transparent;
+  border-bottom: 1px dotted #8a5a2b;
+  padding: 0;
+  border-radius: 0;
+  &:hover {
+    color: var(--tertiary);
+  }
+}
+
+// Links to notes that aren't on the site (DM-only or not written yet) read as plain text
+a.internal.broken {
+  color: inherit;
+  border-bottom: none;
+  pointer-events: none;
+  cursor: text;
+  opacity: 1;
+}
+
+// Blockquotes (character overviews) as candle-lit panels
+blockquote {
+  border-left: 2px solid #b5562a;
+  background: #17110d;
+  padding: 0.4rem 1rem;
+  font-style: italic;
+}
+
+hr {
+  border-color: var(--lightgray);
+}
+
+table {
+  th {
+    font-family: var(--headerFont);
+    color: var(--dark);
+    font-weight: 400;
+  }
+  td,
+  th {
+    border-color: var(--lightgray);
+  }
+}
+
+::selection {
+  background: #b5562a66;
+}

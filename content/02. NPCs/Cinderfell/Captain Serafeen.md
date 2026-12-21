@@ -1,0 +1,33 @@
+---
+aliases:
+- Serafeen
+---
+Location: [[Baron's Keep]], [[Cinderfell]] - Heading back to the King?
+Occupation: Captain of the Royal Guard
+Race: 
+Gender: Female?
+Age: 
+
+Features:
+
+---
+Related Quests:
+
+---
+[[Session 4]]
+- [[Gloin]] said his captain is Serafeen
+
+[[Session 6]]
+- [[Torbek]] said he spoke with Serafeen to organise the meeting with [[Baron Lyle Blackwood]]
+
+[[Session 9]]
+- Arrives at [[CoC Cave]] the morning after a night of drinking
+- Tells the group they need to head to the [[Cinderfell Mines]]
+- Sent [[Helga]] a memo telling her to give the group some items.
+
+[[Session 11]]
+- Enters the sickroom while the party is waking and sends a guard to fetch [[Baron Lyle Blackwood|Lyle]].
+- Seen later at the festivities, speaking with [[Renion Rouge]].
+
+[[Session 13]]
+- Present in [[Saidiel]]’s room when the party first returns with the [[Moonstone Nightshade]] flowers, keeping an eye on the door.
