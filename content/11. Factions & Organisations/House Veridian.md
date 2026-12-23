@@ -14,4 +14,4 @@
 - The house’s specific crimes, current leadership, and whether it knows Jazz’s present location.
 
 ---
-Related notes: [[Jazz Quillspine]], [[Alrick Veridian]], [[Tobias Veridian]]
+Related notes: [[Jazz Quillspine]], [[02. NPCs/Related to PCs/Jazz/Alrick Veridian|Alrick Veridian]], [[02. NPCs/Related to PCs/Jazz/Tobias Veridian|Tobias Veridian]]

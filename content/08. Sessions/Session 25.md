@@ -23,7 +23,7 @@ Session 25 followed the party’s first full day at sea aboard The Gilded Gull. 
 - He starts talking about how he found the current group
 - Astor and Jazz convince him to make Damakos cook a desert for everyone this evening
 - Lysander speaks with Brannoch and Mr Fumble and asks if they have a religion
-- Lysanders god is Bahamit 
+- Lysanders god is Bahamut 
 - He convinces Brannoch to give a confession to him later that day
 - Aurelio convinces Damakos to make some food and he agrees to make something for everyone the following day
 - After this Aurelio gathers everyone for dinner

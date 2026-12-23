@@ -63,8 +63,8 @@ Related Quests:
 - Sends a guard to fetch [[Daisy's Necklace]] and another to get [[Renion Rouge|Renion]] for the scrying.
 
 [[Session 14]]
-- Admits he once asked [[Lucien]] to scry on [[Welby]] when he was missing but now doesn’t trust those results.
-- Accept [[Welby]]'s old sword from [[Jazz Quillspine|Jazz]] to serve as a new scrying focus for [[Saidiel]].
+- Admits he once asked [[Lucien]] to scry on [[Welby Blackwood|Welby]] when he was missing but now doesn’t trust those results.
+- Accept [[Welby Blackwood|Welby]]'s old sword from [[Jazz Quillspine|Jazz]] to serve as a new scrying focus for [[Saidiel]].
 - Gives the party 3 gold pieces each to prepare for their journey.
 - Tells [[Cora Blackwood|Cora]] they “need to send the girls out,” later explained as marrying his daughters off to secure alliances.
 - Discusses options for reaching the [[Isle of Tears]] and supports going through [[Silas]] and a ship.

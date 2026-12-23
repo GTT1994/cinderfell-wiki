@@ -153,7 +153,7 @@ aliases:
 - Receives a Sending from [[Saidiel]]: Lyle is physically well but concerningly obsessed with the [[Gem Stone Crown]]; Saidiel will seek [[Umbral Solar]] contacts and has seen few recent [[Three Eyed Cult]] sightings.
 
 [[Session 25]]
-- Discusses religion with [[Brannoch]] and [[Mr Fumble]], identifying [[Bahamut]] as his god, and persuades Brannoch to give a confession later that day.
+- Discusses religion with [[Brannoch]] and [[Mr Fumble]], identifying Bahamut as his god, and persuades Brannoch to give a confession later that day.
 - Receives Brannoch’s confession that a fight he started accidentally led to a village fire and deaths; Brannoch’s left arm bears extensive burn scars.
 - Finds the troupe’s unappealing vegetable soup unexpectedly delicious.
 

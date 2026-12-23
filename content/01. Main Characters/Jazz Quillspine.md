@@ -152,7 +152,7 @@ aliases:
 - Bets [[Astor Maren|Astor]] over who can sleep with [[Aurelio Vantessa]] first, then helps convince Aurelio to have [[Damakos]] cook a dessert for the troupe.
 - Finds the troupe’s unappealing vegetable soup unexpectedly delicious.
 - Uses a song to reassure [[Paddy Doyle]] that the party will honour its circus cover rather than abandon the troupe at shore.
-- Consults [[Madame Yesolde Crane]] about [[Flyn Stoutmane]]. Her reading says Flyn is alive, working “very hard,” thinks of Jazz daily, and can only be freed by going to “the source of the issue.”
+- Consults [[Madame Yesolde Crane]] about [[02. NPCs/Related to PCs/Jazz/Flyn Stoutmane|Flyn Stoutmane]]. Her reading says Flyn is alive, working “very hard,” thinks of Jazz daily, and can only be freed by going to “the source of the issue.”
 - Tells [[Lysander Felheart|Lysander]] and [[Damakos]] about Flyn back in the cabin.
 
 [[Session 26]]
