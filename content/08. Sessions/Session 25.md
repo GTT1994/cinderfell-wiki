@@ -1,6 +1,14 @@
+<div class="session-nav">
+
+[[Session 24|← Session 24]] [[08. Sessions/index|All sessions]] [[Session 26|Session 26 →]]
+
+</div>
+
+## Recap
+
 Session 25 followed the party’s first full day at sea aboard The Gilded Gull. In the cabin, the group discussed how to avoid whatever work the crew might expect of them, while Silas made it clear he was not a fan of Aurelio. On deck, Captain Halvard Penn explained that the Isle of Tears is a set of three tropical holiday islands, the northern one being Isle Perla, now caught up in political tension as several countries claim ownership. Passage from Silvershore may be expensive, and Halvard admitted he did not know why the troupe’s Mayor’s Manor performance had been cancelled. Elandir distracted the acrobat twins and rescued their rope with his magic boots. Astor and Jazz overheard Aurelio arguing with Paddy and talked him into having Damakos cook dessert, while Lysander persuaded Brannoch to confess. Over a surprisingly delicious soup, Paddy accused the party of planning to abandon the troupe at shore until Jazz calmed him with a song. Madame Yesolde told Jazz that Flyn is alive, working “very hard,” and can only be freed by going to “the source of the issue.” Brannoch confessed to Lysander that a fight had accidentally led to a deadly village fire. The night ended with Astor’s prank sending Paddy overboard, before she and Elandir pulled him back to safety.
 
----
+## Notes
 
 - we continue in the cabin
 - the group discuss how to get out of whatever job they are requested of by the crew
@@ -53,18 +61,23 @@ Session 25 followed the party’s first full day at sea aboard The Gilded Gull. 
 - He thanks the two for saving his life then goes to bed
 - Lysander and Damakos enter the cabin and talk to Jazz. He speaks of Flyn, the man he asked Yesolde about.
 
-| Name  | Downed |
-| -------- | ------------ | ------------ | --------- | ----- | ------------- | --------- | ----------- | ------ |
-| Astor    |              |              |           |       |               |           | 1           |        |
-| Damaoks  |              |              |           |       |               | 1         |             |        |
-| Elandir  |              |              |           |       |               |           |             |        |
-| Jazz     |              |              |           |       |               |           | 1           |        |
-| Lysander |              |              |           |       |               |           |             |        |
-| Sloane   |              |              |           |       |               |           |    | Damage Dealt | Damage Taken | Hp Healed | Kills | Friendly Fire | 1s rolled | 20s rolled  | Downed |
-| -------- | ------------ | ------------ | --------- | ----- | ------------- | --------- | ----------- | ------ |
-| Astor    |              |              |           |       |               |           | 1           |        |
-| Damaoks  |              |              |           |       |               | 1         |             |        |
-| Elandir  |              |              |           |       |               |           |             |        |
-| Jazz     |              |              |           |       |               |           | 1           |        |
-| Lysander |              |              |           |       |               |           |             |        |
-| Sloane   |              |              |           |       |               |           |             |        |
+| Name     | Downed |     |     |     |     |     |     |              |              |           |       |               |           |            |        |
+| -------- | ------ | --- | --- | --- | --- | --- | --- | ------------ | ------------ | --------- | ----- | ------------- | --------- | ---------- | ------ |
+| Astor    |        |     |     |     |     |     | 1   |              |              |           |       |               |           |            |        |
+| Damaoks  |        |     |     |     |     | 1   |     |              |              |           |       |               |           |            |        |
+| Elandir  |        |     |     |     |     |     |     |              |              |           |       |               |           |            |        |
+| Jazz     |        |     |     |     |     |     | 1   |              |              |           |       |               |           |            |        |
+| Lysander |        |     |     |     |     |     |     |              |              |           |       |               |           |            |        |
+| Sloane   |        |     |     |     |     |     |     | Damage Dealt | Damage Taken | Hp Healed | Kills | Friendly Fire | 1s rolled | 20s rolled | Downed |
+| Astor    |        |     |     |     |     |     | 1   |              |              |           |       |               |           |            |        |
+| Damaoks  |        |     |     |     |     | 1   |     |              |              |           |       |               |           |            |        |
+| Elandir  |        |     |     |     |     |     |     |              |              |           |       |               |           |            |        |
+| Jazz     |        |     |     |     |     |     | 1   |              |              |           |       |               |           |            |        |
+| Lysander |        |     |     |     |     |     |     |              |              |           |       |               |           |            |        |
+| Sloane   |        |     |     |     |     |     |     |              |              |           |       |               |           |            |        |
+
+<div class="session-nav">
+
+[[Session 24|← Session 24]] [[08. Sessions/index|All sessions]] [[Session 26|Session 26 →]]
+
+</div>

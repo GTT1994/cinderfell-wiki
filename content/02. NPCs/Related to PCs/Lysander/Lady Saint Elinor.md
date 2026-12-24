@@ -3,18 +3,20 @@ aliases:
 - Saint Elinor
 - Elinor
 ---
-Location: 
-Occupation: 
-Race:
-Gender: 
-Age: 
+<div class="facts">
 
-Features:
+- <span class="k">Status</span> <span class="v">Unknown</span>
 
----
-Related Quests:
+</div>
 
----- 
-[[Session 8]]
+## History
+
+<details class="log" open>
+<summary>Session 8</summary>
+
 - [[Lysander Felheart]] mentions a religious cross belonging to him which has been stolen
 - [[Brother Aelric]] died when assassins (suspected [[Three Eyed Cult]] members) came to steal the cross
+
+[[Session 8|Full session notes]]
+
+</details>

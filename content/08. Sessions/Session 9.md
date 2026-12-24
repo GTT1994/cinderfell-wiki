@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[Session 8|← Session 8]] [[08. Sessions/index|All sessions]] [[Session 10|Session 10 →]]
+
+</div>
+
 - [[Damakos]], [[Lysander Felheart|Lysander]] [[Elandir Greythorn|Elandir]] heading towards [[Lower Town]]
 - [[Jazz Quillspine|Jazz]], [[Astor Maren]] still in [[Amber Tiger Tavern]]
 - [[Sloane Shellcross]] being lead home by [[Gloin]]
@@ -84,3 +90,9 @@
 | Jazz     | 30           |              |           |       |               |           |            |        |
 | Lysander | 5            | 3            | 9         |       |               | 1         |            |        |
 | Sloane   | 8            | 24           |           |       |               | 1         |            |        |
+
+<div class="session-nav">
+
+[[Session 8|← Session 8]] [[08. Sessions/index|All sessions]] [[Session 10|Session 10 →]]
+
+</div>

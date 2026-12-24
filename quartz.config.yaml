@@ -44,8 +44,13 @@ plugins:
         - folder
         - name
   - source: "@quartz-community/footer"
-    options:
-      links: {}
+    enabled: false
+  - source: "@quartz-community/content-meta" # its dates only show when the site was published
+    enabled: false
+  - source: "@quartz-community/table-of-contents"
+    layout:
+      position: right
+      priority: 5 # above the graph
   - source: "@quartz-community/note-properties"
     options:
       hidePropertiesView: true

@@ -1,6 +1,14 @@
+<div class="session-nav">
+
+[[Session 20|← Session 20]] [[08. Sessions/index|All sessions]] [[Session 22|Session 22 →]]
+
+</div>
+
+## Recap
+
 Session 21 began the Mayor’s Manor heist in earnest, with all three teams entering the estate through their planned roles. Jazz, Elandir, and Sloane passed through the theatre route and were confined to the performers’ guest house until their 8 PM headline show; Damakos joined Chef Thadius in the kitchens; and Astor and Lysander arrived as Sunspire relatives in Silas’s smart wagon. The party successfully moved the Bag of Holding inside through Capurnicus, with Lysander retrieving it invisibly, Astor hiding it in the gardens, Damakos recovering it, and Elandir receiving it at the guest house. Damakos impressed Thadius with the banquet soup and prepared both ordinary and Dragon’s Kiss-laced cookies, while the party learned the dungeon stairs are concealed behind a wall. The session ended during the traditional elven dance when Lucien pulled Astor aside and demanded to know how she had obtained an invitation to his cousin’s party.
 
----
+## Notes
 
 - at the sip going over the plan
 - Capurnicus code name is hooters
@@ -91,3 +99,9 @@ Session 21 began the Mayor’s Manor heist in earnest, with all three teams ente
 | Jazz     |              |              |           |       |               |           | 1          |        |
 | Lysander |              |              |           |       |               |           |            |        |
 | Sloane   |              |              |           |       |               |           |            |        |
+
+<div class="session-nav">
+
+[[Session 20|← Session 20]] [[08. Sessions/index|All sessions]] [[Session 22|Session 22 →]]
+
+</div>

@@ -1,6 +1,14 @@
+<div class="session-nav">
+
+[[Session 25|← Session 25]] [[08. Sessions/index|All sessions]]
+
+</div>
+
+## Recap
+
 Session 26 began with the party waking aboard The Gilded Gull to find Sloane missing from her bed; she was soon found by the mast talking with Brannoch. Damakos scolded Paddy for cooking only for himself, then sneaked an omelette until Lysander caught his lie and sent him back to cook for everyone. Jazz and Elandir spotted dark water trailing from the stern, and when Aurelio claimed it was oil from a broken barrel, Lysander could tell he was lying. The party planned for Jazz to distract Aurelio while the others investigated, but the ship lurched violently as a serpent with several heads burst through the deck and up the hull. Most of the crew fled below, Brannoch was pushed overboard, and only Captain Halvard and Aurelio stayed on deck. Jazz distracted the beast with sheep and Confusion, Astor held it with Storm Sphere and battered it with lightning, Elandir leapt from the mast and later stunned it, and Damakos joined the fight still in his chef’s outfit. Jazz was knocked unconscious but healed by Lysander, and after the serpent surrounded Astor, the party finally killed it.
 
----
+## Notes
 
 - Start the session on the guilded gull on the way to Umbral solar
 - The group goes to sleep and takes a long rest
@@ -44,3 +52,9 @@ Session 26 began with the party waking aboard The Gilded Gull to find Sloane mis
 | Jazz     | 11           | 67           |           |       |               |           | 1          |        |
 | Lysander |              |              | 27        |       |               | 1         | 1          |        |
 | Sloane   |              |              |           |       |               |           |            |        |
+
+<div class="session-nav">
+
+[[Session 25|← Session 25]] [[08. Sessions/index|All sessions]]
+
+</div>

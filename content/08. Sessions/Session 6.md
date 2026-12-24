@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[Session 5|← Session 5]] [[08. Sessions/index|All sessions]] [[Session 7|Session 7 →]]
+
+</div>
+
 - Got a map of [[Aldoria]]
 - First age (millions of years ago) there was a fight between gods that causes one large land mass to split into 3, two large ones on west and east and one smaller in centre.
 - [[Cinderfell]] is located on the Western continent.
@@ -78,3 +84,9 @@
 | Jazz     |              |              |           |       |               |           |            |        |
 | Lysander |              |              |           |       |               |           |            |        |
 | Sloane   |              |              |           |       |               | 1         |            |        |
+
+<div class="session-nav">
+
+[[Session 5|← Session 5]] [[08. Sessions/index|All sessions]] [[Session 7|Session 7 →]]
+
+</div>

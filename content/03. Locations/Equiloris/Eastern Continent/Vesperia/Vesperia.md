@@ -1,13 +1,6 @@
-Continent: Eastern Continent
-Location: North Eastern Country
-Size: 
+<div class="facts">
 
----
-Overview:
-	
+- <span class="k">Continent</span> <span class="v">Eastern Continent</span>
+- <span class="k">Location</span> <span class="v">North Eastern Country</span>
 
----
-
-Visited Locations:
-
----
+</div>

@@ -1,6 +1,15 @@
+<div class="session-nav">
+
+[[Session 16|← Session 16]] [[08. Sessions/index|All sessions]] [[Session 18|Session 18 →]]
+
+</div>
+
+## Recap
+
 Session 17 saw the Champions of Cinderfell desperately searching for a way to bypass the growing naval blockade surrounding Umbral and the Isle of Tears. Silas left to investigated the docks and military harbour for captains willing to risk the crossing, Sloaned rejoined the rest of the group and followed Astor’s lead to track down a shady contact named Memit in Port Argent’s merchant district. Along the way, Damakos caught a starving street child named Zeke attempting to pickpocket him, learning of a feared underworld figure known as the Coin King — “the devil beneath the streets.” Memit eventually led the party through hidden sewer passages into a sprawling underground market filled with smugglers, criminals, narcotics, magical curiosities, and monster traders. There the group encountered the Coin King himself, a charismatic and dangerous tiefling named Caspien, who offered them passage to the Isle of Tears in exchange for completing a task. To earn his help, the party was sent into a sewer arena-like chamber to deal with his “little Gigi,” a monstrous Great Goregoth disguised beneath lily pads in the water. During the brutal battle, Sloane’s summoned bear was devoured almost immediately and Elandir was swallowed whole before Damakos eventually cut him free from the creature’s corpse after the party killed it. Throughout the session, tensions surrounding Umbral continued to build, with rumours of strict government inspections, destroyed smuggling vessels, rising hostility toward Lunarians, and fears that the region may be on the brink of open war.
 
----
+## Notes
+
 - the time is 15:25
 - It took 30 mins to get to the market district
 - Astor tells the group about her interaction with Memit
@@ -74,3 +83,9 @@ Session 17 saw the Champions of Cinderfell desperately searching for a way to by
 | Jazz     | 24           | 15           |           |       |               |           | 1          |        |
 | Lysander |              | 22           | 55        |       |               |           | 1          |        |
 | Sloane   | 28           | 54           |           |       |               | 1         |            | 1      |
+
+<div class="session-nav">
+
+[[Session 16|← Session 16]] [[08. Sessions/index|All sessions]] [[Session 18|Session 18 →]]
+
+</div>

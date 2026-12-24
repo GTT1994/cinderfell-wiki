@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[Session 14|← Session 14]] [[08. Sessions/index|All sessions]] [[Session 16|Session 16 →]]
+
+</div>
+
 - Sloane awoken by capurnicus and see two mysterious figures at head of the ship
 - Sloane attempts to hide while sending capurnicus out to see what is happening
 - Through beast sense Sloane can see more figures emerging and she tries to call out to warn Patch
@@ -51,3 +57,9 @@
 | Jazz     | 21           |              |           | 1     |               |           |            |        |
 | Lysander |              | 8            | 39        |       |               | 1         |            |        |
 | Sloane   | 161          | 6            |           | 3     |               |           | 1          |        |
+
+<div class="session-nav">
+
+[[Session 14|← Session 14]] [[08. Sessions/index|All sessions]] [[Session 16|Session 16 →]]
+
+</div>

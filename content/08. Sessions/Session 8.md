@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[Session 7|← Session 7]] [[08. Sessions/index|All sessions]] [[Session 9|Session 9 →]]
+
+</div>
+
 - On top of the [[Lighthouse]]
 - [[Elandir Greythorn]] has re-joined the group
 - [[Saidiel]] is going to start to cast some incantations around the [[Lighthouse]] to secure it.
@@ -100,3 +106,9 @@
 | Jazz     |              |              |           |       |               |           | 1          |        |
 | Lysander |              |              |           |       |               | 1         |            |        |
 | Sloane   |              |              |           |       |               | 1         | 1          |        |
+
+<div class="session-nav">
+
+[[Session 7|← Session 7]] [[08. Sessions/index|All sessions]] [[Session 9|Session 9 →]]
+
+</div>

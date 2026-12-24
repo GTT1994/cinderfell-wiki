@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[Session 10|← Session 10]] [[08. Sessions/index|All sessions]] [[Session 12|Session 12 →]]
+
+</div>
+
 - fell through circle of teleportation cast by [[Saidiel]]
 - only just made it out alive
 - Find self awakening one by one, fully rested
@@ -71,3 +77,9 @@
 | Jazz     |              |              |           |       |               |           | 1          |        |
 | Lysander |              |              |           |       |               |           |            |        |
 | Sloane   |              |              |           |       |               | 1         |            |        |
+
+<div class="session-nav">
+
+[[Session 10|← Session 10]] [[08. Sessions/index|All sessions]] [[Session 12|Session 12 →]]
+
+</div>

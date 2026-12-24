@@ -1,6 +1,15 @@
+<div class="session-nav">
+
+[[Session 15|← Session 15]] [[08. Sessions/index|All sessions]] [[Session 17|Session 17 →]]
+
+</div>
+
+## Recap
+
 Session 16 began aboard the Iron Durge following the party’s victory over the fish people and the sea burial of Patch. After resting, the group arrived at Port Argent, the largest free port in the nation and a sprawling trade city far larger than Cinderfell. As they approached, they discovered a heavy military blockade surrounding Umbral Lunar, with ships being searched, turned away, or denied passage entirely under orders linked to the Citadel. After passing harbour inspections and receiving magically stamped visitor permits, the party split up to investigate the city. Silas and Sloane searched the docks for ships willing to bypass the blockade, while the others explored Port Argent’s districts, including the vast merchant bazaar, the heavily guarded naval district, and the city’s religious quarter. The group learned that all travel to Umbral Lunar had recently been suspended, that military approval was required to cross the blockade, and that tensions across Aldoria were rising rapidly. Along the way, Jazz and Astor purchased strange magical items and encountered signs of a growing criminal underworld hidden beneath the city’s respectable surface. In the religious district, Jazz and Lysander met Father Eldan, who explained that even long-standing religious missions to Umbral had been halted, hinting at the scale of the crisis. The session ended at the Argent Sip tavern, where Astor uncovered a connection to illegal smuggling routes after being sold a narcotic known as Dragon’s Kiss by a mysterious Solar man, who instructed the group to meet a contact named Memit in the merchant district — setting the stage for the party’s descent into Port Argent’s criminal underbelly.
 
----
+## Notes
+
 - all still on iron durge
 - just finished fighting fish people that hunt humanoids for sport
 - Patch died and was given a sea burial
@@ -118,3 +127,9 @@ Session 16 began aboard the Iron Durge following the party’s victory over the 
 | Jazz     |              |              |           |       |               |           | 1          |        |
 | Lysander |              |              |           |       |               |           |            |        |
 | Sloane   |              |              |           |       |               |           |            |        |
+
+<div class="session-nav">
+
+[[Session 15|← Session 15]] [[08. Sessions/index|All sessions]] [[Session 17|Session 17 →]]
+
+</div>

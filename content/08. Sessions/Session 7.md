@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[Session 6|← Session 6]] [[08. Sessions/index|All sessions]] [[Session 8|Session 8 →]]
+
+</div>
+
 -  Awoke to the smell of cooked breakfast
 - [[Saidiel]] is cooking breakfast, a heros feats
 - Need to decide 100Gp per person or food and Materials. We decided the food and materials
@@ -40,3 +46,9 @@
 | Jazz     | 16           | 34           | 12        |       |               |           | 1          |        |
 | Lysander | 29           |              | 8         | 1     |               | 1         | 1          |        |
 | Sloane   | 18           | 45           |           | 1     |               | 2         |            | 1      |
+
+<div class="session-nav">
+
+[[Session 6|← Session 6]] [[08. Sessions/index|All sessions]] [[Session 8|Session 8 →]]
+
+</div>

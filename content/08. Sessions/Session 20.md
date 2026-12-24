@@ -1,6 +1,14 @@
+<div class="session-nav">
+
+[[Session 19|← Session 19]] [[08. Sessions/index|All sessions]] [[Session 21|Session 21 →]]
+
+</div>
+
+## Recap
+
 Session 20 focused on finalising the Mayor’s Manor heist and gathering the last pieces of intelligence before the event. The Coin King confirmed that travel to Umbral Solar remained blocked, refused to reveal the item’s identity, and supplied only part of the manor plans; the party concluded that Kyia was likely held in the dungeons below. They established code names, Sending Stone pairs, and “Powdered Kumquat” as the abort phrase, then set a sequence involving Capurnicus flying the Bag of Holding over the wall, Damakos disrupting the guards, a stage distraction to steal a dungeon key, and a regroup in the lower levels. Silas resolved his trouble at the Salty Siren and prepared the wagon for the operation, while Zeke’s sewer scouting produced a sketch showing three cells and large guards. Alongside the heist preparations, Saidiel warned Lysander that the obsidian mines were growing more active and that Cinderfell’s situation was worsening.
 
----
+## Notes
 
 - in the office of the coin king
 - There’s a blockade stopping any travel to Umbral solar
@@ -65,13 +73,10 @@ Session 20 focused on finalising the Mayor’s Manor heist and gathering the las
 - He hands over a parchment but it’s soaking in sewage
 - There are three cells but he couldn’t see what’s in them
 - There are big men down there but they didn’t see him
-- 
+-
 
-| Name     | Damage Dealt | Damage Taken | Hp Healed | Kills | Friendly Fire | 1s rolled | 20s rolled | Downed |
-| -------- | ------------ | ------------ | --------- | ----- | ------------- | --------- | ---------- | ------ |
-| Astor    |              |              |           |       |               |           |            |        |
-| Damaoks  |              |              |           |       |               |           |            |        |
-| Elandir  |              |              |           |       |               |           |            |        |
-| Jazz     |              |              |           |       |               |           |            |        |
-| Lysander |              |              |           |       |               |           |            |        |
-| Sloane   |              |              |           |       |               |           |            |        |
+<div class="session-nav">
+
+[[Session 19|← Session 19]] [[08. Sessions/index|All sessions]] [[Session 21|Session 21 →]]
+
+</div>

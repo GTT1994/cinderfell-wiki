@@ -1,6 +1,14 @@
+<div class="session-nav">
+
+[[Session 17|← Session 17]] [[08. Sessions/index|All sessions]] [[Session 19|Session 19 →]]
+
+</div>
+
+## Recap
+
 Session 18 focused heavily on planning and espionage as the Champions of Cinderfell prepared for an ambitious infiltration of Mayor Delapor Von Fey’s heavily guarded birthday celebration. After defeating Gigi and earning the attention of Caspien, the Coin King revealed the party’s true task: recovering a mysterious item carried by a captured thieves’ guild operative named Kyia, who was now imprisoned somewhere within the Mayor’s estate. Caspien cared little for Kyia’s survival, making it clear the unknown item was the true objective. The party split up across Argent City to prepare for the heist. Astor, Lysander, and Damakos gathered disguises, sold equipment, and coordinated infiltration plans, while Jazz, Sloane, and Elandir investigated alternative entry routes through the theatre district and surrounding streets. Jazz attempted to secure a position as entertainment for the noble celebration, while Sloane used summoned rats and Speak with Animals to scout the sewers beneath the manor, discovering cramped tunnels, heavy guard presence, and possible hidden access points. Meanwhile, Saidiel provided magical guidance from afar, revealing information about the influential noble Lord Alden Sunspire and suggesting the party might gain leverage through noble connections. Silas was recruited to organise a stagecoach escape route once the operation was complete. Throughout the session, the group constructed increasingly elaborate plans involving noble disguises, chef uniforms, sewer infiltration, and staged performances, all while uncovering more about the immense wealth, paranoia, and security surrounding Argent City’s elite. By the end of the session, the party stood on the edge of one of their most dangerous missions yet: infiltrating a heavily fortified noble manor during a grand political celebration while searching for a mysterious item important enough for the Coin King to risk everything to recover.
 
----
+## Notes
 
 - Just killed Gigi
 - All sat at a table
@@ -70,3 +78,9 @@ Session 18 focused heavily on planning and espionage as the Champions of Cinderf
 | Jazz     |              |              |           |       |               | 1         | 1          |        |
 | Lysander |              |              |           |       |               |           |            |        |
 | Sloane   |              |              |           |       |               | 1         | 1          |        |
+
+<div class="session-nav">
+
+[[Session 17|← Session 17]] [[08. Sessions/index|All sessions]] [[Session 19|Session 19 →]]
+
+</div>

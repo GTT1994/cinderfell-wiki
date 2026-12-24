@@ -1,6 +1,14 @@
+<div class="session-nav">
+
+[[Session 22|← Session 22]] [[08. Sessions/index|All sessions]] [[Session 24|Session 24 →]]
+
+</div>
+
+## Recap
+
 Session 23 brought the Mayor’s Manor heist to a successful close. After a tense first encounter, Kyia accepted that the party had been sent by Caspien and revealed that the item she had been protecting was a closed ledger concealed within a portal. The group explored additional hidden rooms in the dungeon, recovering coin, strange flowers, and poison ingredients before using invisibility, disguise magic, and Kyia’s ruthlessness to evade the guards. They escaped the manor through the carriage checkpoint by hiding their magical belongings in the Bag of Holding, then returned through the sewers to the Barnacle and Blade. Kyia gave the Ledger to Caspien, who stored it in his own astral portal without revealing its purpose, then she left unseen. Caspien honoured his promise of passage and offered routes to Umbral Solar or the Isle of Tears; the party chose the longer, safer route to Umbral Solar and must meet him at the Salty Siren at 7 AM to board the boat under cover identities. At midnight, their three-day Port Argent visitor stamps began glowing—a mark that remains active and risks attracting guard attention. The celebration ended with drinking games, Astor winning 1,000 gp, and Damakos losing a dice wager that forced him to sign a blood contract: he must perform a favour whenever the Coin King requests it, with Caspien alone deciding when the debt is repaid.
 
----
+## Notes
 
 - start the session in the dungeon alone with Kyia
 - Lysander and Jazz are still disguised as Lucien and the torturer
@@ -79,3 +87,9 @@ Session 23 brought the Mayor’s Manor heist to a successful close. After a tens
 | Jazz     |              |              |           |       |               |           | 1          |        |
 | Lysander |              |              | 15        |       |               |           |            |        |
 | Sloane   |              |              |           |       |               |           |            |        |
+
+<div class="session-nav">
+
+[[Session 22|← Session 22]] [[08. Sessions/index|All sessions]] [[Session 24|Session 24 →]]
+
+</div>

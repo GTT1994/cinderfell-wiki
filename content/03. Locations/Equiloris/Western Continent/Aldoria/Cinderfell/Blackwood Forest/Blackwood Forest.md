@@ -1,20 +1,34 @@
-Location: [[Cinderfell]]
+<div class="facts">
 
-Visited Locations:
+- <span class="k">Location</span> <span class="v">[[Cinderfell]]</span>
+
+</div>
+
+## Visited locations
+
 - [[Blackwood Crypt]]
 
----
-Related Quests:
+## Related quests
+
 - [[Blacksmith Quest]]
 
----
-[[Session 2]]
+## History
+
+<details class="log">
+<summary>Session 2</summary>
+
 -  [[Torbek]] tells us about the Forest
 - Near [[Cinderfell City]]
 - Can be dangerous
 - Tells us to find a [[Gem Stone]] inside the [[Blackwood Crypt]] there -- [[Blacksmith Quest]]
 
-[[Session 3]]
+[[Session 2|Full session notes]]
+
+</details>
+
+<details class="log">
+<summary>Session 3</summary>
+
 - Head into the forest to find Crypt
 - Can see rough path full of webs to the left
 - Can see clear-ish path to the right
@@ -27,10 +41,26 @@ Related Quests:
 - Found a release, which opened the stones
 - Lead to entrance to [[Blackwood Crypt]]
 
-[[Session 4]]
+[[Session 3|Full session notes]]
+
+</details>
+
+<details class="log">
+<summary>Session 4</summary>
+
 - After leaving [[Blackwood Crypt]] felt like something was watching us
 - Had to fight a Minotaur and won
 - [[Damakos]] took a horn
 
-[[Session 8]]
+[[Session 4|Full session notes]]
+
+</details>
+
+<details class="log" open>
+<summary>Session 8</summary>
+
 - Found a secret passage in [[Hidden Caves]] that lead to the Forest
+
+[[Session 8|Full session notes]]
+
+</details>

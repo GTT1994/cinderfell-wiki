@@ -1,6 +1,14 @@
+<div class="session-nav">
+
+[[Session 18|← Session 18]] [[08. Sessions/index|All sessions]] [[Session 20|Session 20 →]]
+
+</div>
+
+## Recap
+
 Session 19 turned the party’s broad infiltration plan into three workable routes into Mayor Delapor Von Fey’s celebration. Astor and Lysander infiltrated Lord Alden Sunspire’s home by posing as distant relatives, with Lysander’s magic helping secure the invitations, family clothes, and a signet ring needed for their noble disguise. Meanwhile, Jazz, Sloane, and Elandir won the theatre audition as The Three Must-Get-Beers and became the event’s headline performers. Damakos secured a place in Chef Thadius’s catering team after stepping in as a missing soup tester, giving the group direct access to the manor kitchens. The party also made contact with local street children to find Zeke, gathered supplies and disguises, and returned to the Coin King, who provided a proper map and manor plans. By the end of the session, every team had a route into the party, but the true objective—the item Kyia had been sent to steal—remained unknown.
 
----
+## Notes
 
 - Dawn War deities 
 - Astor, Damakos, Lysander in the market
@@ -122,3 +130,9 @@ Session 19 turned the party’s broad infiltration plan into three workable rout
 | Jazz     |              |              |           |       |               | 1         | 2          |        |
 | Lysander |              |              |           |       |               |           |            |        |
 | Sloane   |              |              |           |       |               |           |            |        |
+
+<div class="session-nav">
+
+[[Session 18|← Session 18]] [[08. Sessions/index|All sessions]] [[Session 20|Session 20 →]]
+
+</div>

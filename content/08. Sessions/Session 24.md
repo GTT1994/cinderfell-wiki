@@ -1,6 +1,14 @@
+<div class="session-nav">
+
+[[Session 23|← Session 23]] [[08. Sessions/index|All sessions]] [[Session 25|Session 25 →]]
+
+</div>
+
+## Recap
+
 Session 24 began the party’s journey out of Port Argent. After a hurried wake-up at the Argent Sip, the group met Caspien at the Salty Siren and boarded The Gilded Gull, a worn but well-kept circus ship bound for Umbral Solar. Caspien revealed that he had quietly blocked the troupe’s chance to perform at the Mayor’s Manor, warning the party to keep its own victory secret. The party adopted its cover roles, met ringmaster Aurelio Vantessa, Captain Halvard Penn, and the other performers, and settled into the cramped shipboard lodgings. Astor borrowed a temporary tarot deck from the suspicious Madame Yesolde and gave Elandir a reading centred on his mother, personal change, and a future secret. Although the party considered changing the route, it chose to continue to Umbral Solar, where Silas expects to find onward passage to the Isle of Tears. Saidiel contacted Lysander with troubling news: Lyle is well, but newly obsessed with the Gem Stone Crown; she will investigate Umbral contacts and reports few recent cult sightings. Jazz plans to seek Madame Yesolde’s help after dinner regarding an unknown person. As the ship sailed away, the party’s expired Port Argent visitor stamps gradually faded from their hands.
 
----
+## Notes
 
 - all passed out at the argent sip, waking up after a short rest to catch early boat and meet king coin
 - Jazz wakes up Elendir and tells him he needs to be more assertive with the group, say what he wants and not be pushed over
@@ -82,3 +90,9 @@ Session 24 began the party’s journey out of Port Argent. After a hurried wake-
 | Jazz     |              |              |           |       |               | 2         |            |        |
 | Lysander |              |              |           |       |               |           |            |        |
 | Sloane   |              |              |           |       |               |           | 1          |        |
+
+<div class="session-nav">
+
+[[Session 23|← Session 23]] [[08. Sessions/index|All sessions]] [[Session 25|Session 25 →]]
+
+</div>

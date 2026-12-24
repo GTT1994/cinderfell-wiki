@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[Session 9|← Session 9]] [[08. Sessions/index|All sessions]] [[Session 11|Session 11 →]]
+
+</div>
+
 - [[Gloin]] dead
 - [[Lucien]] stood in front of us laughing
 - All entrapped in some force energy that doesn't allow to pass
@@ -23,11 +29,8 @@
 - [[Lysander Felheart|Lysander]] and [[Elandir Greythorn|Elandir]] just managed to get everyone through the portal that [[Saidiel]] made
 - Everyone is knocked out and in a coma.
 
-| Name     | Damage Dealt | Damage Taken | Hp Healed | Kills | Friendly Fire | 1s rolled | 20s rolled | Downed |
-| -------- | ------------ | ------------ | --------- | ----- | ------------- | --------- | ---------- | ------ |
-| Astor    |              |              |           |       |               |           |            |        |
-| Damaoks  |              |              |           |       |               |           |            |        |
-| Elandir  |              |              |           |       |               |           |            |        |
-| Jazz     |              |              |           |       |               |           |            |        |
-| Lysander |              |              |           |       |               |           |            |        |
-| Sloane   |              |              |           |       |               |           |            |        |
+<div class="session-nav">
+
+[[Session 9|← Session 9]] [[08. Sessions/index|All sessions]] [[Session 11|Session 11 →]]
+
+</div>

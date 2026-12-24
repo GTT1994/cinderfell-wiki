@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[08. Sessions/index|All sessions]] [[Session 2|Session 2 →]]
+
+</div>
+
 - Found ourselves holding mysterious scroll
 - Scroll contained invite to "Masquerade of Whispers"
 - Signed with the letter "O"
@@ -17,3 +23,9 @@
 | Lysander | 30          | 2            | 0             |
 | Sloane   | 13          | 11           | 0             |
    
+
+<div class="session-nav">
+
+[[08. Sessions/index|All sessions]] [[Session 2|Session 2 →]]
+
+</div>

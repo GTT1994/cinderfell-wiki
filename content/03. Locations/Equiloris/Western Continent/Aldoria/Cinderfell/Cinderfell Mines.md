@@ -2,18 +2,37 @@
 aliases:
 - Mines
 ---
-Location: [[Cinderfell]] or near by
+<div class="facts">
 
----
-[[Session 6]]
+- <span class="k">Location</span> <span class="v">[[Cinderfell]] or near by</span>
+
+</div>
+
+## History
+
+<details class="log">
+<summary>Session 6</summary>
+
 - Mines have collapsed some 100 years ago
 - Used to be used to get [[Sun Stone Obsidian]]
 
-[[Session 8]]
+[[Session 6|Full session notes]]
+
+</details>
+
+<details class="log">
+<summary>Session 8</summary>
+
 - [[Baron Lyle Blackwood]] recommended we bare arms when entering the [[Cinderfell Mines]] and to expect a battle
 - His ancestor [[Perrin Blackwood]] would have been the last person in the mines
 
-[[Session 9]]
+[[Session 8|Full session notes]]
+
+</details>
+
+<details class="log">
+<summary>Session 9</summary>
+
 - Located via a spiral staircase into the side of a mountain in [[Upper Town]], near [[CoC Cave]]
 - [[Baron Lyle Blackwood]] says his ancestor [[Perrin Blackwood]] closed the [[Cinderfell Mines]] on purpose
 - A powerful spell in there is causing the bad weather. Also some artefacts of great power could be down there.
@@ -37,17 +56,35 @@ Location: [[Cinderfell]] or near by
 - After the fight the [[Champions of Cinderfell]] line up to a plinth that they are drawn to and the liquid [[Sun Stone Obsidian]] turns into magical objects.
 - As this happens [[Lucien]] appears and traps the group while killing [[Gloin]]
 
-[[Session 10]]
+[[Session 9|Full session notes]]
+
+</details>
+
+<details class="log">
+<summary>Session 10</summary>
+
 - The scene takes place in the same chamber at the bottom of the mines where the party faced [[Lucien]] and the [[Sun Stone Obsidian]] crystal.
 - Initially sealed by [[Lucien]]’s force field, preventing the party from moving.
 - A cave-in begins. Rocks fall around the area, knocking most of the group out.
 - The chamber ultimately collapses, crushing [[Lucien]] while the party escapes via [[Saidiel]]’s portal.
 
-[[Session 11]]
+[[Session 10|Full session notes]]
+
+</details>
+
+<details class="log">
+<summary>Session 11</summary>
+
 - [[Baron Lyle Blackwood|Lyle]] says the bottom of the mines (where [[Gloin]] died) is inaccessible due to the cave in
 - The party travel back here on [[Renion Rouge|Renion]]’s instructions to find the [[Moonstone Nightshade]].
 
-[[Session 12]]
+[[Session 11|Full session notes]]
+
+</details>
+
+<details class="log">
+<summary>Session 12</summary>
+
 - The party returns to the mines, starting at the top of the shaft leading down.
 - As they descend, they notice more gleaming beams and a sense that the cave is “waking up” or coming more to life.
 - At the bottom, they see both the caved-in tomb where they fought [[Lucien]] and two new passages: one left, one right.
@@ -60,9 +97,25 @@ Location: [[Cinderfell]] or near by
 - The wall behind the flowers carries an engraving of the [[Battle of Cinderfell]], tying the flowers and the guardian to that ancient conflict.
 - [[Jazz Quillspine|Jazz]] copies the carvings onto paper for later study.
 
-[[Session 13]]
+[[Session 12|Full session notes]]
+
+</details>
+
+<details class="log">
+<summary>Session 13</summary>
+
 - The party exits after the [[Behir]] fight, noticing again how the [[Sun Stone Obsidian|Obsidian]] seems to be reawakening.
 - [[Cinderfell]] soldiers and guards are clearing and securing the entrance so miners can eventually return, while also ensuring nothing dangerous comes out.
 
-[[Session 20]]
+[[Session 13|Full session notes]]
+
+</details>
+
+<details class="log" open>
+<summary>Session 20</summary>
+
 - [[Saidiel]] reports that the mines are acting up again and magical essence is growing, contributing to the worsening situation in [[Cinderfell]].
+
+[[Session 20|Full session notes]]
+
+</details>

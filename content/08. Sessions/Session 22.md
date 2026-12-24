@@ -1,6 +1,14 @@
+<div class="session-nav">
+
+[[Session 21|← Session 21]] [[08. Sessions/index|All sessions]] [[Session 23|Session 23 →]]
+
+</div>
+
+## Recap
+
 Session 22 saw the Mayor’s Manor heist break open at last. Lucien confronted Astor and Lysander about their Sunspire disguises, but chose not to expose them so long as the party did not disrupt the celebration; he then presented the mayor with nine heavily armed guards and a chilling silver sword. While Damakos distributed Dragon’s Kiss-laced cookies to the ordinary guards, he discovered that a helmeted elven statue concealed the dungeon entrance and required a circular device to unlock it. The Three Must-Get-Beers delivered a successful headline performance despite Lucien trying to steal the spotlight, allowing Elandir to pickpocket the needed device from the head guard. Astor and Damakos opened the hidden route, and the party descended into the dungeons, where they found Kyia being tortured for information about a ledger. After defeating the torturer, freeing Kyia, and dispelling her magic-suppressing collar, the group used disguises and invisibility to send approaching guards away—leaving them finally inside the dungeon, with their rescued operative and the mystery of the ledger still unresolved.
 
----
+## Notes
 
 - In the manor, back in the ball room
 - Astor Is face to face with Lucien who is dancing with her
@@ -109,3 +117,9 @@ Session 22 saw the Mayor’s Manor heist break open at last. Lucien confronted A
 | Jazz     |              |              | 7         |       |               |           |            |        |
 | Lysander |              |              |           |       |               |           |            |        |
 | Sloane   | 20           |              |           |       |               | 2         | 1          |        |
+
+<div class="session-nav">
+
+[[Session 21|← Session 21]] [[08. Sessions/index|All sessions]] [[Session 23|Session 23 →]]
+
+</div>

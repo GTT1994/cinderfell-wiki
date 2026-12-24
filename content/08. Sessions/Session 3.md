@@ -1,10 +1,18 @@
-**Summary:**
+<div class="session-nav">
+
+[[Session 2|← Session 2]] [[08. Sessions/index|All sessions]] [[Session 4|Session 4 →]]
+
+</div>
+
+## Summary
+
 - Went to [[Blackwood Crypt]], solving a few riddles to get in followed by more riddles to go deeper
 - Found a chest we couldn't open so left it
 - Eventually got to a sarcophagus where a cult member was performing a ritual
 - Fought him and a few zombies/skeletons and won
 
-**Notes:**
+## Notes
+
 - On way to forest.
 - Can see webbing towards left (north)
 - Clear-ish path to the right. Taken the path to the right, feels like not alone
@@ -63,3 +71,9 @@
 | Jazz     | 17          | 11           | 6         |       |               |
 | Lysander | 35          | 5            |           | 1     |               |
 | Sloane   | 24          | 6            |           | 1     |               |
+
+<div class="session-nav">
+
+[[Session 2|← Session 2]] [[08. Sessions/index|All sessions]] [[Session 4|Session 4 →]]
+
+</div>

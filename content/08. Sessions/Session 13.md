@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[Session 12|← Session 12]] [[08. Sessions/index|All sessions]] [[Session 14|Session 14 →]]
+
+</div>
+
 - After the fight with the snake
 - Astor takes one of the teeth of the snake and comes out with an electric spark
 - She also takes one of the eyeballs
@@ -154,3 +160,9 @@
 | Jazz     |              |              |           |       |               |           |            |        |
 | Lysander |              |              |           |       |               |           | 1          |        |
 | Sloane   |              |              |           |       |               |           |            |        |
+
+<div class="session-nav">
+
+[[Session 12|← Session 12]] [[08. Sessions/index|All sessions]] [[Session 14|Session 14 →]]
+
+</div>

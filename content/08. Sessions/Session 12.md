@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[Session 11|← Session 11]] [[08. Sessions/index|All sessions]] [[Session 13|Session 13 →]]
+
+</div>
+
 - Sadiel in a bad state and needs further assistance
 - Garretts name day happened
 - Lysander won halfling dice
@@ -57,3 +63,9 @@
 | Jazz     | 49           |              | 19        | 1     |               |           | 1          |        |
 | Lysander |              |              | 97        |       |               |           |            |        |
 | Sloane   | 93           | 7            |           |       |               | 1         | 2          |        |
+
+<div class="session-nav">
+
+[[Session 11|← Session 11]] [[08. Sessions/index|All sessions]] [[Session 13|Session 13 →]]
+
+</div>

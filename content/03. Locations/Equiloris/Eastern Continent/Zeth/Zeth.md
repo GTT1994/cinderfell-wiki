@@ -1,13 +1,6 @@
-Continent: Eastern Continent
-Location: Southern Country
-Size: 
+<div class="facts">
 
----
-Overview:
-	
+- <span class="k">Continent</span> <span class="v">Eastern Continent</span>
+- <span class="k">Location</span> <span class="v">Southern Country</span>
 
----
-
-Visited Locations:
-
----
+</div>

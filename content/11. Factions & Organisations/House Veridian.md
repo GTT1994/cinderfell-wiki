@@ -1,7 +1,9 @@
-# House Veridian
+<div class="facts">
 
-**Type:** Noble house  
-**Connection:** Former employers of [[Jazz Quillspine|Jazz]]
+- <span class="k">Type</span> <span class="v">Noble house</span>
+- <span class="k">Connection</span> <span class="v">Former employers of [[Jazz Quillspine|Jazz]]</span>
+
+</div>
 
 ## Known facts
 

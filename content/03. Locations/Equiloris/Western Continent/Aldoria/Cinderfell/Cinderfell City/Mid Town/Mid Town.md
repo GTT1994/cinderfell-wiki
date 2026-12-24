@@ -1,12 +1,15 @@
-Location: [[Cinderfell City]], [[Cinderfell]]
+<div class="facts">
 
-Visited Locations:
+- <span class="k">Location</span> <span class="v">[[Cinderfell City]], [[Cinderfell]]</span>
+
+</div>
+
+## Visited locations
+
 - [[Amber Tiger Tavern]]
 - [[Blacksmith]]
 - [[Helga's Apothecary]]
 
-Notes:
-- Slightly wealthy side of [[Cinderfell City]]
+## Notes
 
----
- 
+- Slightly wealthy side of [[Cinderfell City]]

@@ -3,7 +3,10 @@
 Run:  python3 -I sync.py
 Never edits the vault; content/ is rebuilt from scratch every run.
 """
-import os, re, shutil
+import os, re, shutil, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from enhance import enhance
 
 VAULT = os.path.expanduser(
     "~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Champions of Cinderfell")
@@ -13,6 +16,7 @@ DST = os.path.join(HERE, "content")
 
 # Paths relative to SRC that never go on the site
 EXCLUDE = {
+    "08. Sessions/Izzy Session 8.md",  # personal notes; stay in the vault only
     "09. Recordings",
     "10. Templates",
     "12. Mysteries & Secrets.md",
@@ -123,16 +127,11 @@ def main():
     for name in EXTRA_FILES:
         shutil.copy2(os.path.join(VAULT, name), os.path.join(DST, name))
 
-    sessions = sorted(
-        (f[:-3] for f in os.listdir(os.path.join(DST, "08. Sessions")) if re.match(r"Session \d+\.md$", f)),
-        key=lambda s: int(s.split()[1]))
     with open(os.path.join(HERE, "site", "index.md"), encoding="utf-8") as f:
-        home = f.read().replace("{{LATEST_SESSION}}", sessions[-1])
-    with open(os.path.join(DST, "index.md"), "w", encoding="utf-8") as f:
-        f.write(home)
+        latest = enhance(DST, f.read())
 
     count = sum(len([n for n in fs if n.endswith(".md")]) for _, _, fs in os.walk(DST))
-    print(f"Synced {count} pages into content/ (latest: {sessions[-1]})")
+    print(f"Synced {count} pages into content/ (latest: Session {latest})")
 
 
 if __name__ == "__main__":

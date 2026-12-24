@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[Session 3|← Session 3]] [[08. Sessions/index|All sessions]] [[Session 5|Session 5 →]]
+
+</div>
+
 - Looted cultist and found another black fist necklace
 - Sarcophagus has runes and languages we can't read
 - [[Damakos]] opens sarcophagus and sees bones of a halfling
@@ -137,6 +143,8 @@
 | Lysander | 14           |              |           |       |               | 3         |            |
 | Sloane   |              |              |           |       |               | 2         |            |
 
+<div class="session-nav">
 
+[[Session 3|← Session 3]] [[08. Sessions/index|All sessions]] [[Session 5|Session 5 →]]
 
-
+</div>

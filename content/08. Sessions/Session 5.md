@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[Session 4|← Session 4]] [[08. Sessions/index|All sessions]] [[Session 6|Session 6 →]]
+
+</div>
+
 - [[Sloane Shellcross]] stayed on the boat, helping [[Silas]]
 - In the pool of fish looking at cliff face going up and pool of water going round.
 - Group decision to sneak around to get a better look.
@@ -32,3 +38,9 @@
 | Jazz     | 46           | 7            | 18        | 1     |               |           | 2          |        |
 | Lysander | 64           | 39           | 22        |       |               |           | 2          | 1      |
 | Sloane   |              |              |           |       |               |           |            |        |
+
+<div class="session-nav">
+
+[[Session 4|← Session 4]] [[08. Sessions/index|All sessions]] [[Session 6|Session 6 →]]
+
+</div>

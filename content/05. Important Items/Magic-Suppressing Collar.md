@@ -1,15 +1,27 @@
-Session Found: [[Session 22]]
-Location Found: [[Dungeon Torture Chamber]], [[Mayor's Manor Dungeons]]
-Held by: Unknown; removed from [[Kyia]]
+<div class="facts">
 
-Features:
+- <span class="k">Session Found</span> <span class="v">[[Session 22]]</span>
+- <span class="k">Location Found</span> <span class="v">[[Dungeon Torture Chamber]], [[Mayor's Manor Dungeons]]</span>
+- <span class="k">Held by</span> <span class="v">Unknown; removed from [[Kyia]]</span>
+
+</div>
+
+## Features
+
 - A magical collar that suppresses the wearer’s magic.
 
----
-Related Quests:
+## Related quests
+
 - [[Save Kyia Quest]]
 
----
-[[Session 22]]:
+## History
+
+<details class="log" open>
+<summary>Session 22</summary>
+
 - The party finds it fitted to Kyia during her imprisonment.
 - [[Lysander Felheart|Lysander]] dispels its magic after the party frees her.
+
+[[Session 22|Full session notes]]
+
+</details>

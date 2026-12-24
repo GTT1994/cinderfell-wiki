@@ -1,3 +1,9 @@
+<div class="session-nav">
+
+[[Session 13|← Session 13]] [[08. Sessions/index|All sessions]] [[Session 15|Session 15 →]]
+
+</div>
+
 - Sadiel knew it was isle of tears due to the beaches being unique and there being magical effects from it (harder to teleport there etc)
 - Elandirs mother was kidnapped a while ago and he lost track of her
 - Lyle asked Lucien to scry on welby but now thinks he can’t trust what he said
@@ -83,3 +89,9 @@
 | Jazz     |              |              |           |       |               | 1         |            |        |
 | Lysander |              |              |           |       |               |           |            |        |
 | Sloane   |              |              |           |       |               |           | 2          |        |
+
+<div class="session-nav">
+
+[[Session 13|← Session 13]] [[08. Sessions/index|All sessions]] [[Session 15|Session 15 →]]
+
+</div>
