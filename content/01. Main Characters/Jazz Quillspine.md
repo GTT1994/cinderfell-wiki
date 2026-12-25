@@ -2,6 +2,12 @@
 aliases:
 - Jazz
 ---
+<div class="portrait">
+
+![[Jazz.jpeg]]
+
+</div>
+
 <div class="facts">
 
 - <span class="k">Played By</span> <span class="v">George</span>
