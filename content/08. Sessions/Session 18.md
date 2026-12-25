@@ -35,7 +35,7 @@ Session 18 focused heavily on planning and espionage as the Champions of Cinderf
 - Lord Alden lives in the pearl district, a fancy area
 - the auditions are at the theatre, near the square in town
 - An event coordinator we need to chat to
-- Elendir, Sloane and Jazz make it to the Guilded Anchor and it looks to be closing
+- Elandir, Sloane and Jazz make it to the Guilded Anchor and it looks to be closing
 - See 8-9 people leaving 
 - Sloane uses her bag of tricks and gets a rat and tells it to pretend to attack her
 - While one guard helps her, Jazz suggests the other guard to answer a bunch of questions
@@ -46,7 +46,7 @@ Session 18 focused heavily on planning and espionage as the Champions of Cinderf
 - The guards left eventually without being one the wiser
 - the group then go to bed
 - Astor, Lysander, Damakos go to the market 
-- Sloane, Elendir, Jazz go to the theatre to audition for the entertainment 
+- Sloane, Elandir, Jazz go to the theatre to audition for the entertainment 
 - Sadiel contacts Lysander, asking how things are going
 - Lysander asks if she knows of Lord Alden, and she says he must be 600+ years
 - he will be keen to go as it’s Mayor Delapor Von Fays birthday. Convince him to bring a gift and he may be in her favour
@@ -54,12 +54,12 @@ Session 18 focused heavily on planning and espionage as the Champions of Cinderf
 - Damakos sells Sadiels pukes for 30 gold
 - Astor sells an officer uniform 
 - There is a queue at theatre for the entertainment
-- Jazz decides to wait in the queue while Sloane and Elendir try to explore the mayors manor
+- Jazz decides to wait in the queue while Sloane and Elandir try to explore the mayors manor
 - Silas meets the group in the market and they recap on what happened
 - They tell him he needs to be the getaway driver so needs to get a stage coach 
 - they then go back to Babus to buy some outfits
 - They organise for her to sort out the full outfits for Lysander and Astor to pretend to be royal and Damakos to pretend to be a chef for 10 gold
-- Sloane and Elendir go to the Mayors manor and it is twice the size of Barons manor
+- Sloane and Elandir go to the Mayors manor and it is twice the size of Barons manor
 - There is a checkpoint where people are checking in and out
 - people Are preparing for the celebrations happening in a days time
 - Sloane uses her bag of tricks and gets a rat, she commands it to go through a sewer grate near by and report back, but it never comes back.

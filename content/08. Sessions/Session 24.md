@@ -11,13 +11,13 @@ Session 24 began the party’s journey out of Port Argent. After a hurried wake-
 ## Notes
 
 - all passed out at the argent sip, waking up after a short rest to catch early boat and meet king coin
-- Jazz wakes up Elendir and tells him he needs to be more assertive with the group, say what he wants and not be pushed over
+- Jazz wakes up Elandir and tells him he needs to be more assertive with the group, say what he wants and not be pushed over
 - He knocks on the doors over the others before going downstairs
 - The time is 5:45 and we need to meet the coin king at 7
 - The group discuss the night before and grab some quick food
 - the group leave for the salty siren before realising that Silas is still in his room
 - They rush to get him and he falls down the stairs in his rush
-- the group then leave, using elendirs urchin feature to get us there quickly and Lysanders pass without trace to sneak by guards
+- the group then leave, using Elandir's urchin feature to get us there quickly and Lysanders pass without trace to sneak by guards
 - The group enter the Salty Siren
 - Sloane sends capurnicus outside to check if Caspien 
 - Jazz flirts with Barrius, the man behind the bar to say we are waiting for the coin king and he says that he’ll be here any moment if he said he’ll be here at 7
@@ -54,11 +54,11 @@ Session 24 began the party’s journey out of Port Argent. After a hurried wake-
 - Damakos And Jazz takes the beds, leaving the hammocks to the others
 - Lysander convinces Jazz to give up the bed for Sloane as she is too big for the hammock
 - the group continue to fight over beds as the ship begins to leave
-- Lysander has a quick nap, Elendir stays in his hammock looking at his leaf pendant
+- Lysander has a quick nap, Elandir stays in his hammock looking at his leaf pendant
 - Damaoks stays in the room
-- Sloane takes Capurnicas and elendirs birds to the animals on the lower deck
+- Sloane takes Capurnicas and Elandir's birds to the animals on the lower deck
 - Jazz goes top deck to see what’s going on
-- Astor practices her tarot reading on Elendir 
+- Astor practices her tarot reading on Elandir 
 - As Jazz and Sloane gets to the main deck they see the half orc, the dragonborn, paddy and the twins
 - The sail has the side profile of a seagull with its beak slightly open, white fur and a blue eye
 - Sloane goes down to the lower deck with animals and can smell it immediately
@@ -68,13 +68,13 @@ Session 24 began the party’s journey out of Port Argent. After a hurried wake-
 - Pip is down there, riding on top of a tiger, giving it some scratches
 - He asks to be introduced to the animals and begins to pet them
 - he then introduces Sloane to his “friends” (the other animals) and she is able to get on well with them easily
-- Back with Astor and Elendir with the tarot card
+- Back with Astor and Elandir with the tarot card
 - The cards mention a mother figure in his past, needs to change his approach in the present, someone in his group will admit to a secret in the future 
-- Elendir is convinced the fortune is true
+- Elandir is convinced the fortune is true
 - Paddy introduces himself to the people in the room and speaks to Lysander about faith
 - Astor and Damakos discuss that they do not like Paddy and his vibe
 - It seems the magical stamp on our hand is now gone
-- Elendir admits he likes the looks of the twins and would like to “practice his acrobatics” with them
+- Elandir admits he likes the looks of the twins and would like to “practice his acrobatics” with them
 - The group discuss options, maybe taking over the ship, persuading them to stop early for medical issue, deceiving them that there’s a storm ahead. But due to the uncharted waters they decide to go as the plan currently is, to Umbral solar
 - Silas reckons he can find a ship there without too much issue
 - Sadiel contacts Lysander again via the sending spell, he responds trying to find out more information from Cinderfell as she mentions Lyle isn’t doing too well

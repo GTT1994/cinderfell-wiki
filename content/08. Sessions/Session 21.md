@@ -52,7 +52,7 @@ Session 21 began the Mayor’s Manor heist in earnest, with all three teams ente
 - We are taken to guest house and left with the other performers 
 - Jazz relaxes at the piano
 - Sloane looks for any hidden door
-- Elendir hangs outside to try and look at guards and get counts/route ideas
+- Elandir hangs outside to try and look at guards and get counts/route ideas
 - they then practice their routine
 - Damakos speaks to another chef, a human lady Working on the stew for the guard
 - He asks her if she needs help or wants him to carry it to the guards room but she says no

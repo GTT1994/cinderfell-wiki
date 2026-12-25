@@ -18,7 +18,7 @@ Session 26 began with the party waking aboard The Gilded Gull to find Sloane mis
 - We head down to find pip to see if he has seen her
 - The Captain is at the wheel, Madame Yesolde is at the far end of the ship, no sight of mr fumble or paddy. Sloane is by the mast Talking to Brannoch. The twins are at the other end, doing some work on the ship
 - Damakos goes to the kitchen and finds paddy. He is making breakfast for himself and Damakos has a go at him for being selfish. When paddy leaves, he makes himself and omelette
-- jazz and Elendir notice some dark waters coming from the back of the ship which looks a bit odd. Jazz mentions it to the captain and he asks for someone to check something, Sloane agrees to go look
+- jazz and Elandir notice some dark waters coming from the back of the ship which looks a bit odd. Jazz mentions it to the captain and he asks for someone to check something, Sloane agrees to go look
 - Damakos finishes his omelette and goes to join Lysander, he lies to Lysander about eating food and Lysander notices. He then persuades Damakos to go back to the kitchen to cook for everyone
 - Aurelio comes up the steps and says the black mucus from behind the ship is nothing to worry about. They were travelling some oil in barrels to sell and one broke so nothing to worry about.
 - The group persuade him to find Damakos in the kitchen while they chat
@@ -27,19 +27,19 @@ Session 26 began with the party waking aboard The Gilded Gull to find Sloane mis
 - Most of the crew run and hide below deck, the captain and Aurelio are only ones on deck
 - Brannoch is pushed off the side of the ship
 - Jazz is able to distract it with sheep on the deck while Astor casts a storm sphere to hold them in place
-- Elendir jumps from the mast to attack the beast
+- Elandir jumps from the mast to attack the beast
 - damakos Runs up from the kitchen (still in chef outfit) and hands out food to the group to help
 - Lysander attempts to polymorph it but it resists the spell
 - Jazz then casts confusion on the beast to stop it from attacking again
-- Elendir continues to attack and Damakos summons a spectral weapon while he tries to find his sword
+- Elandir continues to attack and Damakos summons a spectral weapon while he tries to find his sword
 - Astor cast a lightning bolt on the creature as Lysander casts mirror image
 - the Beast then spits boiling water that hits jazz hurting him a lot but Lysander heals him instantly
 - The beast attacks members of the crew again, hurting the captain and jazz
 - Astor does a lot of lightning damage again and jazz takes a lot of damage again and goes unconscious
 - Damakos, finally with his sword, makes a few attacks on the serpent
-- Lysander heals jazz up as Astor, Damakos and Elendir attack again
+- Lysander heals jazz up as Astor, Damakos and Elandir attack again
 - jazz turns invisible to get out of harms way
-- Elendir manages to stun the beast
+- Elandir manages to stun the beast
 - The beast surrounds Astor and attacks
 - The group eventually kill the beast
 - Session ended immediately after the fight with the group on the boat.

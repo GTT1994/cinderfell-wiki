@@ -22,7 +22,7 @@ Session 23 brought the Mayor’s Manor heist to a successful close. After a tens
 - Jazz investigates a stone wall in the chamber and finds an indentation that is circular, similar to the key we had previously 
 - Lysander places the key in the wall and mechanical gears can be heard but it doesn’t open
 - the group attempts to open the door and fails. Kyia sees what happens and sighs, then pulls the key out the door and the wall slides open
-- Astor finds a chest but can’t open it, Elendir picks the lock and finds a coin pouch with some coins in
+- Astor finds a chest but can’t open it, Elandir picks the lock and finds a coin pouch with some coins in
 - Lysander finds another stone wall and does the same key trick to open it
 - Inside there are flowers, similar to the ones we found in the Cinderfell mine and showed to Renoir, Damakos takes it
 - also there are flowers the Lysander recognises to be ones to make poisons, Lysander takes one of each
@@ -31,7 +31,7 @@ Session 23 brought the Mayor’s Manor heist to a successful close. After a tens
 - Lysander hears someone come down, call for someone and then go back upstairs
 - Lysander opens the door facing the exit and jazz prepares to cast hold person on anyone the other side
 - As it opens there is a guard there, hold person works and Kyia kills then before they can scream
-- The group check the final door and find nothing, Elendir finds a bag of coins, tries to sneakily hide them from the group but accidentally drops the coins
+- The group check the final door and find nothing, Elandir finds a bag of coins, tries to sneakily hide them from the group but accidentally drops the coins
 - the group fight over the coins
 - There are some guards uniforms which Damakos wears
 - Jazz turns Kyia and Lysander invisible and then disguises him as the dead guard by the stairs
@@ -65,7 +65,7 @@ Session 23 brought the Mayor’s Manor heist to a successful close. After a tens
 - The boat leaves the next morning
 - We all have roles as to why we are on the boat
 - Jazz is bard
-- Elendir is arcobat
+- Elandir is arcobat
 - Lysander is preacher
 - Damakos is chef
 - Astor is tarot reader
@@ -74,7 +74,7 @@ Session 23 brought the Mayor’s Manor heist to a successful close. After a tens
 - They stay at the barnacle for a bit and play drinking games
 - Damakos strikes a deal with Caspien, if he can guess the number on a dice then he will owe him a favour, if not then he will sort transport from Umbral solar to the isle of tears
 - Caspien casts astral eye to see the number and guesses correctly, he is now indebted to the coin king
-- the group then drinks, Lysander passes out first, then Elendir throws up towards Caspien but it is blocked by an astral shield
+- the group then drinks, Lysander passes out first, then Elandir throws up towards Caspien but it is blocked by an astral shield
 - jazz gives bardic inspiration to Astor and then passes out
 - Damakos passes out on the table but Caspien is done with the game so Astor wins 1000gp
 - Astor gets Silas to help get the group home

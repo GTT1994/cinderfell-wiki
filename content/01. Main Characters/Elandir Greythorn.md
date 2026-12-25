@@ -4,7 +4,7 @@ aliases:
 ---
 <div class="portrait">
 
-![[Elendir.jpeg]]
+![[Elandir.jpeg]]
 
 </div>
 
@@ -20,6 +20,10 @@ aliases:
 ## Overview
 
 >Elandir Greythorn is a half-elf monk searching for the mother taken from him by the Three-Eyed Cult, who was shunned by her own people for bearing a half-elf son. His half of a leaf pendant was once his only inheritance; now reunited with its matching half, it has confirmed that his mother’s story is tangled up in something powerful and unfinished. Saidiel has located her and Daisy on the Isle of Tears, and every mile of the voyage to Silvershore brings him closer, though passage onward may be costly. He has grown from a solitary scout into a fiercely loyal member of the group, sharing a pact with Astor and Sloane to find her. Under cover as an acrobat aboard the Gilded Gull, he helped haul Astor and Paddy Doyle from the sea, and leapt from the mast to fight the Sea Serpent, stunning it before the party brought it down.
+
+## Appearance
+
+>Elandir is a lean, powerfully built half-elf with sun-warmed skin, gently pointed ears and long, dark-blond hair that hangs loose past his shoulders. His eyes are a vivid blue beneath a heavy brow, and light stubble shadows his jaw, giving his face a watchful intensity that rarely softens around strangers. He wears a weathered, hooded wrap tunic in faded blue and earthy brown, frayed at the hem and cinched with a broad leather belt, over loose trousers that leave him free to move. At his neck hangs a leaf pendant, his own half now clasped to his mother’s. His corded arms are bare but for the dark leather bracers at his wrists, and he fights open-handed, settling into a low stance with the stillness of someone who has already decided where to strike. Three robins, Stella, Bran and Korrin, are rarely far from his shoulder.
 
 ## History
 

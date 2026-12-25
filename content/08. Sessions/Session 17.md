@@ -31,7 +31,7 @@ Session 17 saw the Champions of Cinderfell desperately searching for a way to by
 - She doesn’t like her home country, Umbra Soler
 - Her family haven’t been back for 5 years
 - The store is called Babboo’s Wear
-- Elendir sells some silk dresses to Babboo 
+- Elandir sells some silk dresses to Babboo 
 - Memit arrives and Astor asks about travel to Umbra
 - He is nervous about guards so takes to a under-passage of the river
 - Lysander casts charm person on him to make him tell us his contact on how to get to Umbra
@@ -43,7 +43,7 @@ Session 17 saw the Champions of Cinderfell desperately searching for a way to by
 - he takes us to this underground sewer with lots of pipes and there is a large stench
 - The smell gets stronger as we go further in
 - He stops as we go into an outcove and has to give a secret code to a gated door
-- Elendir overhears the code word “I’ll looking for the man with the biggest balls” and memit replies “my balls stretch so far it reaches my anus”
+- Elandir overhears the code word “I’ll looking for the man with the biggest balls” and memit replies “my balls stretch so far it reaches my anus”
 - The door opens and we are let in as Memit leaves
 - He warns us it is dangerous
 - We enter a stone pipe with a 50ft walk ahead before a bend
@@ -67,8 +67,8 @@ Session 17 saw the Champions of Cinderfell desperately searching for a way to by
 - Sloane uses the bag of tricks to get a brown bear and sends it to the lily pad
 - The lily pad is a giant death toad which eats the bear in one and a battle starts
 - There is a glass viewing area up to the right and Caspien is watching us
-- We kill Gigi while Elendir is inside 
-- Damakos cuts Elendir out of the body
+- We kill Gigi while Elandir is inside 
+- Damakos cuts Elandir out of the body
 - The Coin king levitates down to the area and the toad fades away 
 - He says not many people fight a great goregoth and survive
 - He says he will give us passage to isle of tears if we find something he has lost

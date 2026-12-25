@@ -53,14 +53,14 @@ Session 22 saw the Mayor’s Manor heist break open at last. Lucien confronted A
 - He uses the sending stone to send a message to Lysander about what he found out about the statue/hidden door
 - Lysander replies back to tell Damakos about Lucien and to meet him during the performance 
 - Damakos tries to get to the statue but is stopped by the same guards
-- The trio go on stage and spot Lucien but with help from Elendir also Astor 
+- The trio go on stage and spot Lucien but with help from Elandir also Astor 
 - The performance goes well and the crowd goes wild
 - Jazz gets Astor on stage and tries to get the head guard on stage but Lucien stops him and comes onstage instead
 - With some persuasion we get the guard on stage as well
-- Elendir gets his birds and does a trick to pull them out his ear
-- Half way through he stops Elendir and makes the bird come out of his own mouth, to upstage the group
+- Elandir gets his birds and does a trick to pull them out his ear
+- Half way through he stops Elandir and makes the bird come out of his own mouth, to upstage the group
 - After his trick is done he leaves the stage and Astor casts gust to blow his cape over him but the spell fails
-- Jazz then introduces the guard and Elendir begins his slight of hand trick
+- Jazz then introduces the guard and Elandir begins his slight of hand trick
 - instead of keys he finds something circular and pockets it 
 - He is welcomed off stage and we turn to Astor
 - We give her the bag of holding and the circle device
@@ -104,7 +104,7 @@ Session 22 saw the Mayor’s Manor heist break open at last. Lucien confronted A
 - Jazz heals her and Lysander dispels the magic on the collar
 - Sloane hears noise coming from the corridor 
 - Jazz casts invisibility on Sloane and Astor
-- Elendir and Damakos hide in the cell under bloodied rags
+- Elandir and Damakos hide in the cell under bloodied rags
 - Jazz disguises himself as the torturer
 - Lysander disguises himself as Lucien
 - Three guards arrive and question “Lucien” and believe him, they then turn and leave

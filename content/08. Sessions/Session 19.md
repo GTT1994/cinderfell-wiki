@@ -61,7 +61,7 @@ Session 19 turned the party’s broad infiltration plan into three workable rout
 - They head to the rougher side of town to find some urchins to hire for tomorrow
 - Damakos arrives at the theatre to watch the performances
 - He is allowed but must not disturb maestro Valar Du-Lac
-- As he arrives he sees Jazz, Sloane and Elendir on stage
+- As he arrives he sees Jazz, Sloane and Elandir on stage
 - Sloane uses bag of tricks and gets another rat and a giant goat
 - Elandir is doing acrobatics
 - The Maestro says he wasn’t impressed, he was amazed and we are invited to perform the headline show

@@ -23,7 +23,7 @@ Session 25 followed the party’s first full day at sea aboard The Gilded Gull. 
 - They are holiday islands but recently it his come under political tension as several countries claim ownership of them
 - He says when we arrive on silvershore we can look to getting a ship to them but it can be very expensive
 - He also mentions that their performance at the mayors manor was cancelled and he’s not too sure why
-- Elendir talks to Wren and Sabel as they are working on the ship
+- Elandir talks to Wren and Sabel as they are working on the ship
 - Him talking to them distracts them and they mess up one of the ropes they were tying up
 - He uses his magic boots to grab the ropes and manages to get it and hand the rope back to them
 - Astor and Jazz speak with Aurelio and overhear him and Paddy having a small argument
@@ -37,7 +37,7 @@ Session 25 followed the party’s first full day at sea aboard The Gilded Gull. 
 - After this Aurelio gathers everyone for dinner
 - He gives the group a brownish semi clear watery soup with random vegetables in. It doesn’t look that tasty
 - Jazz and Lysander have a bite and it actually tastes amazingly
-- Astor is suspicious of the stew and asks Lysander and Elendir what they think and they think it’s fine
+- Astor is suspicious of the stew and asks Lysander and Elandir what they think and they think it’s fine
 - Paddy speaks up and says he’s suspicious of the group that joins, don’t know why we are here and think we will bail the second we get to shore
 - Jazz manages to convince him to calm down by performing a song to show the groups performance ability
 - Yesolde leaves to her chamber and mentions to jazz to come find her when he is ready
@@ -53,10 +53,10 @@ Session 25 followed the party’s first full day at sea aboard The Gilded Gull. 
 - Lysander and Damakos head to bed
 - Astor sees Paddy looking over the edge of the ship and casts gust to blow his shirt over the top of his head
 - He panics as that happens and trips and falls over the edge of the ship into the water
-- The crew panic, seeing him over the edge and Astor jumps in after him and tells Elendir to help
-- Elendir finds a lighter barrel and throws it over board as something they can hold on to
+- The crew panic, seeing him over the edge and Astor jumps in after him and tells Elandir to help
+- Elandir finds a lighter barrel and throws it over board as something they can hold on to
 - Astor casts water breathing on them both and mage hand to help him swim
-- Elendir finds some rope and climbs half way down the ship to throw to the two in the water
+- Elandir finds some rope and climbs half way down the ship to throw to the two in the water
 - They grab on and manage to push everyone back onto the ship
 - He thanks the two for saving his life then goes to bed
 - Lysander and Damakos enter the cabin and talk to Jazz. He speaks of Flyn, the man he asked Yesolde about.

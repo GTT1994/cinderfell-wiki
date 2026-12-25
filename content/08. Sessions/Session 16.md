@@ -57,7 +57,7 @@ Session 16 began aboard the Iron Durge following the party’s victory over the 
 - Silas and Sloane head off to try and find a ship
 - lots of people around on every street
 - Military presence on the gate blocking the river
-- Elendir leads the group further into the city
+- Elandir leads the group further into the city
 - there’s residential, market, religious district etc
 - No sign of criminal underbelly as of yet
 - Head towards the Argent Sip
@@ -76,7 +76,7 @@ Session 16 began aboard the Iron Durge following the party’s victory over the 
 - the group sells some unwanted items for gold
 - the group leave to find an apothecary, they find a pop up stand near the river
 - Damakos tries and fails to sell the Behir blood and sludge
-- the group splits up, Damakos Astor and Elendir head to the naval base, Lysander and Jazz head to religious district 
+- the group splits up, Damakos Astor and Elandir head to the naval base, Lysander and Jazz head to religious district 
 - At the naval base the group sees lots of military personnel a well as prisoners who are shackled being taken on and off ships
 - There’s a line of guards standing in a line blocking the way to the base
 - they talk to one of the guards and ask what’s going on with the blockade

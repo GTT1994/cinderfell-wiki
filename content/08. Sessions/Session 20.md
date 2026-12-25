@@ -17,13 +17,13 @@ Session 20 focused on finalising the Mayor’s Manor heist and gathering the las
 - Silas is the getaway driver and will bring Astor and Lysander to the party
 - The walls are 10ft high and each gate will be highly guarded
 - the coin king refuses to say what the item is and just says to find Kyia
-- code names, Astor is puss, Damakos is Ainsley, jazz is Encore, Lysander is sly, Elendir is boog, Sloane is Strider
+- code names, Astor is puss, Damakos is Ainsley, jazz is Encore, Lysander is sly, Elandir is boog, Sloane is Strider
 - Astor and jazz have a sending stone and Lysander and Damakos have one
 - Powdered kumquat is safe word for abort
 - Step 1. Lysander and Astor find the bag of holding that capurnicus brings over the walls
 - Step 2. Poison the soup for the guards so they are a bit more relaxed
 - Step 3. Astor and Lysander do some recon of the dungeons
-- Step 4. Jazz brings the main guard on stage as well as Astor so Elendir can pickpocket the key and give it to Astor
+- Step 4. Jazz brings the main guard on stage as well as Astor so Elandir can pickpocket the key and give it to Astor
 - step 5. Regroup after performance and go into dungeons
 - Step 6. Do dungeon stuff
 - Step 7. Get to stable and leave
