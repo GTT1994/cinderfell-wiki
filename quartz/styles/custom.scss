@@ -212,6 +212,29 @@ details.log {
 .index-table td:first-child {
   min-width: 9rem;
 }
+// Party stats: names stay put while the numbers scroll sideways on phones
+.stats table {
+  width: 100%;
+  margin: 0.5rem 0 1.5rem;
+  th,
+  td {
+    padding: 0.35rem 0.5rem;
+    min-width: 0;
+  }
+  th {
+    font-family: var(--bodyFont); // the heading font's 1 looks like an I
+    line-height: 1.25;
+  }
+  th:first-child,
+  td:first-child {
+    position: sticky;
+    left: 0;
+    background: var(--light);
+  }
+  td {
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+}
 .status {
   color: #b39a78;
   &.dead {

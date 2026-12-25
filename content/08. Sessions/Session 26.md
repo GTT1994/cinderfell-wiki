@@ -42,6 +42,7 @@ Session 26 began with the party waking aboard The Gilded Gull to find Sloane mis
 - Elendir manages to stun the beast
 - The beast surrounds Astor and attacks
 - The group eventually kill the beast
+- Session ended immediately after the fight with the group on the boat.
 
 
 | Name     | Damage Dealt | Damage Taken | Hp Healed | Kills | Friendly Fire | 1s rolled | 20s rolled | Downed |

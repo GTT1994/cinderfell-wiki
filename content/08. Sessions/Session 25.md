@@ -61,20 +61,14 @@ Session 25 followed the party’s first full day at sea aboard The Gilded Gull. 
 - He thanks the two for saving his life then goes to bed
 - Lysander and Damakos enter the cabin and talk to Jazz. He speaks of Flyn, the man he asked Yesolde about.
 
-| Name     | Downed |     |     |     |     |     |     |              |              |           |       |               |           |            |        |
-| -------- | ------ | --- | --- | --- | --- | --- | --- | ------------ | ------------ | --------- | ----- | ------------- | --------- | ---------- | ------ |
-| Astor    |        |     |     |     |     |     | 1   |              |              |           |       |               |           |            |        |
-| Damaoks  |        |     |     |     |     | 1   |     |              |              |           |       |               |           |            |        |
-| Elandir  |        |     |     |     |     |     |     |              |              |           |       |               |           |            |        |
-| Jazz     |        |     |     |     |     |     | 1   |              |              |           |       |               |           |            |        |
-| Lysander |        |     |     |     |     |     |     |              |              |           |       |               |           |            |        |
-| Sloane   |        |     |     |     |     |     |     | Damage Dealt | Damage Taken | Hp Healed | Kills | Friendly Fire | 1s rolled | 20s rolled | Downed |
-| Astor    |        |     |     |     |     |     | 1   |              |              |           |       |               |           |            |        |
-| Damaoks  |        |     |     |     |     | 1   |     |              |              |           |       |               |           |            |        |
-| Elandir  |        |     |     |     |     |     |     |              |              |           |       |               |           |            |        |
-| Jazz     |        |     |     |     |     |     | 1   |              |              |           |       |               |           |            |        |
-| Lysander |        |     |     |     |     |     |     |              |              |           |       |               |           |            |        |
-| Sloane   |        |     |     |     |     |     |     |              |              |           |       |               |           |            |        |
+| Name     | Damage Dealt | Damage Taken | Hp Healed | Kills | Friendly Fire | 1s rolled | 20s rolled | Downed |
+| -------- | ------------ | ------------ | --------- | ----- | ------------- | --------- | ---------- | ------ |
+| Astor    |              |              |           |       |               |           | 1          |        |
+| Damaoks  |              |              |           |       |               | 1         |            |        |
+| Elandir  |              |              |           |       |               |           |            |        |
+| Jazz     |              |              |           |       |               |           | 1          |        |
+| Lysander |              |              |           |       |               |           |            |        |
+| Sloane   |              |              |           |       |               |           |            |        |
 
 <div class="session-nav">
 

@@ -3,15 +3,12 @@
 - "Key: value" lines at the top of a note become a quick-facts box (blank ones are dropped)
 - "[[Session 5]]" blocks become a collapsible History section
 - session, NPC, quest and character section pages are generated from the notes
-- the home page gets the latest recap, active quests and section tiles
+- the Party Stats page is worked out from the session damage tables (stats.py)
+- the home page gets where the party ended up, the latest recap, active quests and section tiles
 """
 import os, re
 
-# Where the party is, for the home page. Hidden automatically once a newer session exists,
-# so an out-of-date location is never shown: update both values after each session.
-PARTY_AS_OF = 26
-PARTY_LOCATION = ("Aboard [[The Gilded Gull]], sailing from [[Port Argent]] "
-                  "to [[Silvershore]] in [[Umbral Solar]]")
+import stats
 
 COLLAPSE_OVER = 3  # histories with more sessions than this start folded, except the newest
 
@@ -170,6 +167,12 @@ def session_page(path, n, numbers):
     return recap
 
 
+def last_line(path):
+    """The final bullet of a session's notes, which says where the party ended up."""
+    bullets = re.findall(r"^[ \t]*[-*][ \t]+(\S.*?)[ \t]*$", read(path), re.M)
+    return bullets[-1] if bullets else ""
+
+
 def cell(text):
     return re.sub(r"(?<!\\)\|", r"\\|", text or "")
 
@@ -240,6 +243,9 @@ def enhance(dst, home_template):
     # Sessions, newest first, grouped by the chapters in the Campaign Timeline
     sdir = os.path.join(dst, "08. Sessions")
     numbers = sorted(int(m.group(1)) for f in os.listdir(sdir) if (m := re.match(r"Session (\d+)\.md$", f)))
+    ended = last_line(os.path.join(sdir, f"Session {numbers[-1]}.md"))
+    tables = {n: read(os.path.join(sdir, f"Session {n}.md")) for n in numbers}
+    write(os.path.join(dst, "15. Party Stats.md"), "---\ntitle: Party Stats\n---\n" + stats.page(tables))
     recaps = {n: session_page(os.path.join(sdir, f"Session {n}.md"), n, numbers) for n in numbers}
     chaps = chapters(dst)
     covered = {n for a, b, _, _ in chaps for n in range(a, b + 1)}
@@ -297,10 +303,7 @@ def enhance(dst, home_template):
     # Home page
     latest = numbers[-1]
     recap = recaps[latest] or next((x for a, b, _, x in chaps if a <= latest <= b), "*No recap yet.*")
-    where = f"**Where we are now:** {PARTY_LOCATION}\n" if PARTY_AS_OF >= latest else ""
-    if not where:
-        print(f"Note: update PARTY_AS_OF and PARTY_LOCATION in enhance.py for Session {latest}; "
-              "the home page is hiding the old location.")
+    where = f"**Where we ended up:** {ended}\n" if ended else ""
     pills = " ".join(f"[[{r[:-3]}|{t}]]" for r, t, _ in active)
     home = home_template
     for k, v in {"LATEST_SESSION": f"Session {latest}", "RECAP": recap, "WHERE": where, "ACTIVE_QUESTS": pills}.items():

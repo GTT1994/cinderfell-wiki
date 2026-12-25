@@ -33,6 +33,7 @@ cssclasses:
 - [[03. Locations/index|Locations]] <span>From Cinderfell to Umbral</span>
 - [[07. Quests/index|Quests]] <span>Active, completed, goals and questions</span>
 - [[08. Sessions/index|Sessions]] <span>Notes from every session</span>
+- [[15. Party Stats|Party stats]] <span>Damage, healing, kills and dice</span>
 - [[11. Factions & Organisations/index|Factions]] <span>Who answers to whom</span>
 - [[05. Important Items/index|Important items]] <span>Relics, trinkets and evidence</span>
 - [[06. Major Events/index|Major events]] <span>The battles that shaped the world</span>
