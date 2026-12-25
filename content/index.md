@@ -13,7 +13,7 @@ cssclasses:
 
 <div class="pills">
 
-[[Session 26|Full session notes]] [[08. Sessions/index|All sessions]] [[14. Campaign Timeline|Story so far]] [[Equiloris|World map]] [[15. Party Stats|Party stats]]
+[[Session 26|Full session notes]] [[08. Sessions/index|All sessions]] [[14. Campaign Timeline|Story so far]] [[16. Day by Day|Timeline]] [[Equiloris|World map]] [[15. Party Stats|Party stats]]
 
 </div>
 
@@ -34,6 +34,7 @@ cssclasses:
 - [[03. Locations/index|Locations]] <span>From Cinderfell to Umbral</span>
 - [[07. Quests/index|Quests]] <span>Active, completed, goals and questions</span>
 - [[08. Sessions/index|Sessions]] <span>Notes from every session</span>
+- [[16. Day by Day|Timeline]] <span>What happened on each day</span>
 - [[15. Party Stats|Party stats]] <span>Damage, healing, kills and dice</span>
 - [[11. Factions & Organisations/index|Factions]] <span>Who answers to whom</span>
 - [[05. Important Items/index|Important items]] <span>Relics, trinkets and evidence</span>

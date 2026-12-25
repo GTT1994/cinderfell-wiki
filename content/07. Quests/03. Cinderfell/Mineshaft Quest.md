@@ -47,7 +47,7 @@
 <details class="log">
 <summary>Session 12</summary>
 
-- The group return to the [[Cinderfell Mines|Mines]] after being in a coma for the last 15 days
+- The group return to the [[Cinderfell Mines|Mines]] after being in a coma for the last 10 days
 - The [[Cinderfell Mines|Mines]] seem to be more alive and "Waking up" with flowers blooming all around the caves
 - The [[Cinderfell Mines|Mines]] was infested with Mephits that attacked the party
 - There are carvings in the walls of the caves depicting three large battles ([[Battle of Cinderfell]], [[Battle of the Soaring Sky]], [[Battle of Giant and Stone]])

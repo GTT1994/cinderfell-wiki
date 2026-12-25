@@ -295,6 +295,116 @@ details.log {
 div:has(> .portrait) + div > .facts {
   display: flow-root;
 }
+// Day by Day: one column per day, scrolling left to right
+.timeline-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  a {
+    border: 1px solid #6b4a2a;
+    border-radius: 4px;
+    padding: 0.3rem 0.7rem;
+    line-height: 1.35;
+    &:hover {
+      border-color: var(--tertiary);
+    }
+  }
+}
+.timeline-key {
+  color: #b39a78;
+}
+.timeline {
+  container-type: inline-size;
+  overflow-x: auto;
+  padding: 0.5rem 0 1rem;
+  scrollbar-color: #8a5a2b #17110d;
+  &:focus-visible {
+    outline: 1px solid var(--tertiary);
+  }
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  > ul,
+  > div > ul {
+    display: flex;
+    width: max-content;
+  }
+  > ul > li,
+  > div > ul > li {
+    box-sizing: border-box;
+    width: 15rem;
+    margin: 0;
+    padding: 0 1rem 0 0;
+  }
+  .when {
+    display: block;
+    font-family: var(--headerFont);
+    font-size: 1.15rem;
+    line-height: 1.725rem;
+    color: var(--dark);
+    white-space: nowrap;
+    // the right margin fills the view, so a jump puts its day at the left edge
+    scroll-margin: 6rem calc(100cqw - 14rem) 6rem 0;
+    &.past {
+      font-size: 1rem;
+      line-height: 1.725rem; // same height as the larger day headings
+    }
+    &.past,
+    &.gap {
+      color: #b39a78;
+    }
+  }
+  .place {
+    display: block;
+    min-height: 1.6em;
+    color: #b39a78;
+    line-height: 1.6;
+  }
+  li ul {
+    position: relative;
+    margin: 0.6rem -1rem 0 0;
+    padding: 1.1rem 1rem 0 0;
+    border-top: 2px solid #b5562a;
+    &::before {
+      content: "";
+      position: absolute;
+      top: -7px;
+      left: 0;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--dark);
+    }
+  }
+  li:has(> .past) ul,
+  li:has(> .gap) ul {
+    border-top-style: dashed;
+    &::before {
+      background: #7a6248;
+    }
+  }
+  li li {
+    margin: 0 0 0.5rem;
+    padding: 0.5rem 0.7rem;
+    line-height: 1.35;
+    background: #17110d;
+    border: 1px solid var(--lightgray);
+  }
+  li li:has(.fight) {
+    border-left: 3px solid #e07a5a;
+  }
+  .src {
+    display: block;
+    font-size: 0.9rem;
+    margin-top: 0.2rem;
+  }
+}
+.timeline-key .fight {
+  border-left: 3px solid #e07a5a;
+  padding-left: 0.5rem;
+}
 .status {
   color: #b39a78;
   &.dead {

@@ -4,6 +4,7 @@
 - "[[Session 5]]" blocks become a collapsible History section
 - session, NPC, quest and character section pages are generated from the notes
 - the Party Stats page is worked out from the session damage tables (stats.py)
+- the Day by Day note becomes a timeline that runs left to right
 - the home page gets where the party ended up, the latest recap, active quests and section tiles
 """
 import os, re
@@ -219,6 +220,32 @@ def chapters(dst):
     return [(int(a), int(b or a), t, x) for a, b, t, x in found]
 
 
+def timeline(path):
+    """Day by Day note: "## Chapter" / "### Day 3 — Place" / bullets -> one list item per day.
+    A "**Fight:**" bullet is highlighted; a closing [[Session N]] becomes a small link."""
+    front, body = split_frontmatter(read(path))
+    intro, *parts = re.split(r"^## (.+)$", body, flags=re.M)
+    jumps, days = [], []
+    for chapter, text in zip(parts[::2], parts[1::2]):
+        _, *entries = re.split(r"^### (.+)$", text, flags=re.M)
+        slug = "t-" + re.sub(r"[^a-z0-9]+", "-", chapter.lower()).strip("-")
+        for i, (head, events) in enumerate(zip(entries[::2], entries[1::2])):
+            when, _, place = head.partition(" — ")
+            kind = "past" if not when.startswith("Day") else "gap" if when.startswith("Days") else "day"
+            anchor = f' id="{slug}"' if i == 0 else ""
+            days.append(f'- <span class="when {kind}"{anchor}>{when}</span> <span class="place">{place}</span>')
+            for e in re.findall(r"^- (.+)$", events, re.M):
+                e = re.sub(r"\s*\[\[(Session \d+)\]\]$", r' <span class="src">[[\1]]</span>', e)
+                fight = e.startswith("**Fight:**")
+                days.append("\t- " + (f'<span class="fight">{e[10:].strip()}</span>' if fight else e))
+        if entries:
+            jumps.append(f'<a href="#{slug}">{chapter}</a>')
+    write(path, join(front, intro.strip() + '\n\n<div class="timeline-jump">' + " ".join(jumps)
+                     + '</div>\n\n<p class="timeline-key"><span class="fight">Marks a fight</span></p>\n\n'
+                     + '<div class="timeline" tabindex="0" role="region" aria-label="Timeline, scrolls sideways">\n\n'
+                     + "\n".join(days) + "\n\n</div>\n"))
+
+
 def first_sentences(text, limit=260):
     out = ""
     for s in re.split(r"(?<=[.!?])\s+", text):
@@ -241,7 +268,7 @@ def enhance(dst, home_template):
         for name in sorted(files):
             rel = os.path.relpath(os.path.join(root, name), dst)
             if (not name.endswith(".md") or name == "index.md"
-                    or rel.startswith(("08. Sessions", "14."))):
+                    or rel.startswith(("08. Sessions", "14.", "16."))):
                 continue
             title = re.sub(r"^\d+\.\s+", "", name[:-3])
             person = rel.startswith(("01.", "02."))
@@ -265,6 +292,8 @@ def enhance(dst, home_template):
         body += f"## {t}\n\n{x}\n\n" + '<div class="pills">\n\n'
         body += " ".join(f"[[Session {n}]]" for n in reversed(nums)) + "\n\n</div>\n\n"
     section_page(dst, "08. Sessions", "Sessions", body)
+
+    timeline(os.path.join(dst, "16. Day by Day.md"))
 
     # NPCs by place, with role and status
     groups = {}
