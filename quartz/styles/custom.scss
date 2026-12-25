@@ -57,6 +57,7 @@ blockquote {
   background: #17110d;
   padding: 0.4rem 1rem;
   font-style: italic;
+  display: flow-root; // sits beside a portrait instead of behind it
 }
 
 hr {

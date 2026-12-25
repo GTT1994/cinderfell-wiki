@@ -19,7 +19,7 @@ aliases:
 
 ## Overview
 
->Sloane Shellcross is an antlered half-elf ranger driven by the disappearance of her brother at sea, which she believes is connected to the Three-Eyed Cult. Divorced, fiercely independent, and often reckless in the way she pushes through grief, she has found a steadier purpose in the Champions and in her bond with her owl companion, Capurnicus. Her magic, animal allies, and willingness to scout the dangerous route have repeatedly made her the group’s eyes ahead. She has also pledged herself alongside Astor to help Elandir find his mother, turning their separate losses into a shared promise. After escaping the Mayor’s Manor heist, she is travelling undercover as the circus troupe’s muscle toward Umbral Solar and has quickly made herself at home among the animals aboard ship.
+>Sloane Shellcross is an antlered half-elf ranger driven by the disappearance of her brother at sea, which she believes is connected to the Three-Eyed Cult. Divorced, fiercely independent, and often reckless in the way she pushes through grief, she has found a steadier purpose in the Champions and in her bond with her owl companion, Capurnicus. Her magic, animal allies, and willingness to scout the dangerous route have repeatedly made her the group’s eyes ahead. She has also pledged herself alongside Astor to help Elandir find his mother, turning their separate losses into a shared promise. Travelling to Silvershore as the circus troupe’s muscle, she has made herself at home among the animals aboard the Gilded Gull. She was talking with Brannoch by the mast on the morning he was pushed overboard, and had volunteered to check the dark water behind the ship just before the Sea Serpent struck.
 
 ## History
 

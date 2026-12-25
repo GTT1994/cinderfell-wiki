@@ -2,6 +2,12 @@
 aliases:
 - Elandir
 ---
+<div class="portrait">
+
+![[Elendir.jpeg]]
+
+</div>
+
 <div class="facts">
 
 - <span class="k">Played By</span> <span class="v">Ben</span>
@@ -13,7 +19,7 @@ aliases:
 
 ## Overview
 
->Elandir Greythorn is a half-elf monk searching for the mother taken from him by the Three-Eyed Cult, a loss that began with her exile for bearing a half-elf son. His half of a leaf pendant was once his only inheritance; now reunited with its matching half, it has confirmed that his mother’s story is tangled up in something powerful and unfinished. Saidiel has located her and Daisy on the Isle of Tears, giving Elandir a real destination rather than another rumour. He has grown from a solitary scout into a fiercely loyal member of the group, sharing a pact with Astor and Sloane to find his mother. After proving his agility in the Mayor’s Manor heist, he is travelling undercover as an acrobat with a circus troupe toward Umbral Solar, still studying his leaf pendant and the path to his mother.
+>Elandir Greythorn is a half-elf monk searching for the mother taken from him by the Three-Eyed Cult, who was shunned by her own people for bearing a half-elf son. His half of a leaf pendant was once his only inheritance; now reunited with its matching half, it has confirmed that his mother’s story is tangled up in something powerful and unfinished. Saidiel has located her and Daisy on the Isle of Tears, and every mile of the voyage to Silvershore brings him closer, though passage onward may be costly. He has grown from a solitary scout into a fiercely loyal member of the group, sharing a pact with Astor and Sloane to find her. Under cover as an acrobat aboard the Gilded Gull, he helped haul Astor and Paddy Doyle from the sea, and leapt from the mast to fight the Sea Serpent, stunning it before the party brought it down.
 
 ## History
 

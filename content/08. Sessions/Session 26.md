@@ -50,7 +50,7 @@ Session 26 began with the party waking aboard The Gilded Gull to find Sloane mis
 | Astor    | 84           | 35           |           |       |               | 1         | 1          |        |
 | Damaoks  | 74           |              |           |       |               |           | 1          |        |
 | Elandir  | 92           | 36           |           |       |               | 1         | 1          |        |
-| Jazz     | 11           | 67           |           |       |               |           | 1          |        |
+| Jazz     | 11           | 67           |           |       |               |           | 1          | 2      |
 | Lysander |              |              | 27        |       |               | 1         | 1          |        |
 | Sloane   |              |              |           |       |               |           |            |        |
 

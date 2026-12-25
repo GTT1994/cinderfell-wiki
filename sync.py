@@ -130,7 +130,8 @@ def main():
     for root, dirs, files in os.walk(SRC):
         rel_root = os.path.relpath(root, SRC)
         rel = lambda n: n if rel_root == "." else os.path.join(rel_root, n)
-        dirs[:] = [d for d in dirs if not d.startswith(".") and rel(d) not in EXCLUDE]
+        dirs[:] = [d for d in dirs if not d.startswith(".") and rel(d) not in EXCLUDE
+                   and not d.lower().endswith("images")]  # copy_images handles these
         out_dir = os.path.join(DST, rel_root)
         os.makedirs(out_dir, exist_ok=True)
         for name in files:

@@ -17,7 +17,7 @@ aliases:
 
 ## Overview
 
->Astor Maren is a storm-touched high-elf sorcerer and former pirate who fled the life of Captain Ronan Maren after her uncontrolled magic killed him—then learned he was not her true father at all. Raised as “the captain’s daughter” but never accepted as an equal, she now carries a lightning pendant, a fear of her own power, and the danger of being recognised by her old crew. In Port Argent, she became one of the party’s boldest planners: securing noble invitations, maintaining a false Sunspire identity with Lysander, and moving the Bag of Holding through the Mayor’s Manor. Having escaped the heist and now travelling undercover as a tarot reader with a circus troupe, she remains wary of Lucien and alert to anyone who questions her story.
+>Astor Maren is a storm-touched high-elf sorcerer and former pirate who fled the life of Captain Ronen Maren after her uncontrolled magic killed him—then learned he was not her true father at all. Raised as “the captain’s daughter” but never accepted as an equal, she carries a lightning pendant, a fear of her own power, and the danger of being recognised by her old crew. She has become one of the party’s boldest planners, talking her way into the Mayor’s Manor as a Sunspire noble, and she remains wary of Lucien, who saw through the disguise. Now sailing to Silvershore aboard the Gilded Gull, she poses as “the Wind Whisperer,” a tarot reader whose story Madame Yesolde doubts. Her mischief knocked Paddy Doyle overboard, but she dived in to save him, and her storm magic held and battered the many-headed Sea Serpent that attacked the ship.
 
 ## History
 

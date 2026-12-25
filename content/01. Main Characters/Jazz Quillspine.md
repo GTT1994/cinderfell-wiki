@@ -13,7 +13,7 @@ aliases:
 
 ## Overview
 
->Jaskerel “Jazz” Quillspine is a tiefling bard who escaped House Veridian after exposing its corruption and losing two fingers to its punishment. Raised by a travelling circus and later made a court jester, he hides grief, anger, and fear behind a performer’s charm, but his music remains the centre of who he is. The possibility that the Citadel of Mages may be able to restore his hand gives him a fragile hope, while the threat of House Veridian still shadows him. Jazz has become a key social and creative force in the Champions: he fixes what breaks, bolsters his friends, and turns performances into practical tools. After the Mayor’s Manor heist, he is travelling undercover as a bard with a circus troupe aboard [[The Gilded Gull]], bound for Umbral Solar.
+>Jaskerel “Jazz” Quillspine is a tiefling bard who escaped House Veridian after exposing its corruption and losing two fingers to its punishment. Raised by a travelling circus and later made a court jester, he hides grief, anger, and fear behind a performer’s charm, but his music remains the centre of who he is. The possibility that the Citadel of Mages may be able to restore his hand gives him a fragile hope, while the threat of House Veridian still shadows him. He is a key social and creative force in the Champions, fixing what breaks and turning performances into practical tools. Travelling as a bard aboard [[The Gilded Gull]], he has learned from Madame Yesolde that [[Flyn Stoutmane]] is alive and thinks of him daily, but can only be freed by going to “the source of the issue.” He was knocked unconscious in the Sea Serpent attack before Lysander healed him.
 
 ## Appearance
 

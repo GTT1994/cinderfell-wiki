@@ -12,7 +12,7 @@
 
 ## Overview
 
->Damakos is a tiefling paladin who left his family rather than accept the unfair demands imposed on them, and has since sought to impose order wherever cruelty and chaos take hold. His blunt pragmatism, fierce healing, and willingness to stand in the way make him the party’s shield, even when he is also the first to suggest an unorthodox solution. The Black Pendant and the reawakening Sun Stone Obsidian mines have drawn him into deeper mysteries, while repeated encounters with the Three-Eyed Cult have convinced him that its influence is closing in. Following the Mayor’s Manor heist, he is travelling undercover as a chef with a circus troupe toward Umbral Solar—while carrying an open-ended blood debt to the Coin King.
+>Damakos is a tiefling paladin who left his family rather than accept the unfair demands imposed on them, and has since sought to impose order wherever cruelty and chaos take hold. His blunt pragmatism, fierce healing, and willingness to stand in the way make him the party’s shield, even when he is also the first to suggest an unorthodox solution. The Black Pendant and the reawakening Sun Stone Obsidian mines have drawn him into deeper mysteries, while repeated encounters with the Three-Eyed Cult have convinced him that its influence is closing in. He also carries an open-ended blood debt to the Coin King, who alone decides when it is called in. Travelling to Silvershore as the circus troupe’s chef, he has ended up genuinely cooking for the crew, and joined the fight against the Sea Serpent still in his chef’s outfit.
 
 ## Appearance
 
