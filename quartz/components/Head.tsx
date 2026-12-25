@@ -127,6 +127,8 @@ export default (() => {
         )}
 
         <link rel="icon" href={iconPath} />
+        {/* sorting and filters on the Party Stats page */}
+        <script src={joinSegments(baseDir, "static/stats.js")} defer data-persist></script>
         {description && <meta name="description" content={description} />}
         <meta name="generator" content="Quartz" />
 

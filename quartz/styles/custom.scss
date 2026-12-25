@@ -235,6 +235,65 @@ details.log {
     font-variant-numeric: lining-nums tabular-nums;
   }
 }
+.stats th button {
+  all: unset;
+  cursor: pointer;
+  white-space: nowrap;
+  &:hover {
+    color: var(--tertiary);
+  }
+  &:focus-visible {
+    outline: 1px solid var(--tertiary);
+    outline-offset: 2px;
+  }
+}
+.stats-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: end;
+  label {
+    display: grid;
+    gap: 0.2rem;
+    color: #b39a78;
+  }
+  label[hidden] {
+    display: none;
+  }
+  select {
+    font: inherit;
+    color: var(--darkgray);
+    background: #17110d;
+    border: 1px solid #6b4a2a;
+    border-radius: 4px;
+    padding: 0.35rem 0.5rem;
+  }
+  p {
+    flex-basis: 100%;
+    margin: 0;
+  }
+}
+
+// A picture on the first line of a character, NPC or item note
+.portrait {
+  float: right;
+  width: 14rem;
+  margin: 0 0 1rem 1.25rem;
+  p {
+    margin: 0;
+  }
+  img {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    border: 1px solid #6b4a2a;
+  }
+}
+// Quartz wraps each block in a div of its own
+div:has(> .portrait) + div > .facts {
+  display: flow-root;
+}
 .status {
   color: #b39a78;
   &.dead {
@@ -255,6 +314,11 @@ details.log {
     font-size: 1.4rem;
   }
 
+  .portrait {
+    float: none;
+    width: min(16rem, 100%);
+    margin: 0 auto 1rem;
+  }
   .facts li {
     grid-template-columns: 7rem 1fr;
   }

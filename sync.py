@@ -3,7 +3,7 @@
 Run:  python3 -I sync.py
 Never edits the vault; content/ is rebuilt from scratch every run.
 """
-import os, re, shutil, sys
+import os, re, shutil, sys, unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from enhance import enhance
@@ -23,8 +23,9 @@ EXCLUDE = {
     "13. Party Reference.md",
     "Champions of Cinderfell.md",  # empty home note; the landing page replaces it
 }
-# Files outside SRC that published notes embed
-EXTRA_FILES = ["WhatsApp Image 2025-10-23 at 19.38.33 2.jpeg"]  # world map
+# Folders whose pictures never go on the site, even if a published note shows one
+PRIVATE = re.compile(r"DNU|To send to Sam|Recordings", re.I)
+EMBED = re.compile(r"!\[\[([^\]|#]+?\.(?:png|jpe?g|webp|gif|avif|svg|heic))\s*(?:\\?\|[^\]]*)?\]\]", re.I)
 
 NUMBERED = re.compile(r"^\d+\.\s+(.*)$")
 
@@ -81,6 +82,33 @@ def dedent_lists(path):
         f.write("\n".join(out))
 
 
+def copy_images():
+    """Copy only the pictures that published notes show, wherever Obsidian saved them."""
+    wanted = {}
+    for root, _, files in os.walk(DST):
+        for name in files:
+            with open(os.path.join(root, name), encoding="utf-8") as f:
+                for target in EMBED.findall(f.read()):
+                    wanted.setdefault(nfc(target.split("/")[-1]), name)
+    for root, dirs, files in os.walk(VAULT):
+        dirs[:] = [d for d in dirs if not d.startswith(".") and not PRIVATE.search(d)]
+        for name in files:
+            if nfc(name) in wanted:
+                note = wanted.pop(nfc(name))
+                inside = os.path.relpath(root, SRC)
+                out = DST if inside.startswith("..") else os.path.join(DST, inside)
+                os.makedirs(out, exist_ok=True)
+                shutil.copy2(os.path.join(root, name), os.path.join(out, name))
+                if name.lower().endswith(".heic"):
+                    print(f"Note: {name} (in {note}) is HEIC, which most browsers can't show; save it as JPEG.")
+    for name, note in wanted.items():
+        print(f"Note: picture not found: {name} (in {note})")
+
+
+def nfc(name):
+    return unicodedata.normalize("NFC", name).lower()
+
+
 def add_title(path, title):
     with open(path, encoding="utf-8") as f:
         text = f.read()
@@ -106,17 +134,16 @@ def main():
         out_dir = os.path.join(DST, rel_root)
         os.makedirs(out_dir, exist_ok=True)
         for name in files:
-            if name.startswith(".") or rel(name) in EXCLUDE:
+            if name.startswith(".") or not name.endswith(".md") or rel(name) in EXCLUDE:
                 continue
             if rel_root == "08. Sessions" and not has_content(os.path.join(root, name)):
                 continue
             out = os.path.join(out_dir, name)
             shutil.copy2(os.path.join(root, name), out)
-            if name.endswith(".md"):
-                fix_vault_paths(out)
-                dedent_lists(out)
+            fix_vault_paths(out)
+            dedent_lists(out)
             m = NUMBERED.match(name)
-            if m and name.endswith(".md"):
+            if m:
                 add_title(out, m.group(1)[:-3])
         # Numbered folders get a clean display name ("01. NPCs" -> "NPCs")
         m = NUMBERED.match(os.path.basename(root))
@@ -124,8 +151,7 @@ def main():
             with open(os.path.join(out_dir, "index.md"), "w", encoding="utf-8") as f:
                 f.write("---\ntitle: " + m.group(1) + "\n---\n")
 
-    for name in EXTRA_FILES:
-        shutil.copy2(os.path.join(VAULT, name), os.path.join(DST, name))
+    copy_images()
 
     with open(os.path.join(HERE, "site", "index.md"), encoding="utf-8") as f:
         latest = enhance(DST, f.read())

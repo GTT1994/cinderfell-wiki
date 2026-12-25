@@ -15,6 +15,7 @@ COLLAPSE_OVER = 3  # histories with more sessions than this start folded, except
 SESSION = re.compile(r"^\s*\[\[Session (\d+)\]\]\s*:?\s*$")
 LABEL = re.compile(r"^\*{0,2}([A-Z][^:*\[\]|]{0,34}?)\s*(?:\*\*\s*:|:\*\*|:)\s*(.*?)\s*$")
 RULE = re.compile(r"^\s*-{3,}\s*$")
+IMAGE = re.compile(r"\s*(!\[\[[^\]|]+\.(?:png|jpe?g|webp|gif|avif|svg)(?:\|[^\]]*)?\]\])[ \t]*(?:\n|\Z)", re.I)
 PROSE = {"Description", "Overview", "Notes", "Appearance"}  # never squeezed into the facts box
 
 
@@ -114,15 +115,21 @@ def facts_box(facts):
     return '<div class="facts">\n\n' + "\n".join(rows) + "\n\n</div>\n\n" if rows else ""
 
 
-def restructure(path, title, is_person):
+def restructure(path, title, is_person, portrait=False):
     front, body = split_frontmatter(read(path))
+    m = IMAGE.match(body)  # a picture on the first line
+    picture = m.group(1) + "\n\n" if m else ""
+    if m:
+        body = body[m.end():]
     facts, blocks, sessions = parse(body, title)
     if is_person:
         status = life(facts, front)
         facts = [(k, v) for k, v in facts if k != "Status" and v != "Dead"]
         if status:
             facts.append(("Status", status))
-    out = facts_box(facts)
+    if picture and portrait:
+        picture = f'<div class="portrait">\n\n{picture}</div>\n\n'
+    out = picture + facts_box(facts)
     for heading, text in blocks:
         out += (f"## {heading[0] + heading[1:].lower() if heading.istitle() else heading}\n\n" if heading else "") + text + "\n\n"
     if sessions:
@@ -238,7 +245,8 @@ def enhance(dst, home_template):
                 continue
             title = re.sub(r"^\d+\.\s+", "", name[:-3])
             person = rel.startswith(("01.", "02."))
-            notes[rel] = (title, restructure(os.path.join(root, name), title, person))
+            notes[rel] = (title, restructure(os.path.join(root, name), title, person,
+                                             portrait=person or rel.startswith("05.")))
 
     # Sessions, newest first, grouped by the chapters in the Campaign Timeline
     sdir = os.path.join(dst, "08. Sessions")

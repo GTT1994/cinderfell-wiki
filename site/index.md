@@ -12,7 +12,7 @@ cssclasses:
 
 <div class="pills">
 
-[[{{LATEST_SESSION}}|Full session notes]] [[08. Sessions/index|All sessions]] [[14. Campaign Timeline|Story so far]] [[Equiloris|World map]]
+[[{{LATEST_SESSION}}|Full session notes]] [[08. Sessions/index|All sessions]] [[14. Campaign Timeline|Story so far]] [[Equiloris|World map]] [[15. Party Stats|Party stats]]
 
 </div>
 
